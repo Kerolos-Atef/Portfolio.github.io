@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kerolos Atef — Senior Power Platform &amp; SharePoint Developer</title>
+<meta name="description" content="Power Platform, SharePoint and ERP-connected automation developer. Power Apps, Power Automate, SPFx, Dynamics 365 F&amp;O and SAP — bridging plant operations and enterprise systems.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kerolos Atef — Senior Power Platform &amp; SharePoint Developer">
+<meta property="og:url" content="https://kerolos-atef.github.io/Portfolio.github.io/">
+<meta property="og:image" content="https://kerolos-atef.github.io/Portfolio.github.io/Linkedin%20Banner.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:description" content="Power Apps, Power Automate, SharePoint and D365 F&amp;O automation — built by someone who started on the plant floor.">
+<meta name="theme-color" content="#070b14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%232dd4bf'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='13' text-anchor='middle' fill='%2306101f'%3EKA%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/sora@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/sora@5/700.css">
+<style>
+:root{
+  --bg:#070b14; --bg-2:#0b1120;
+  --surface:rgba(255,255,255,.03); --surface-2:rgba(255,255,255,.06);
+  --border:rgba(255,255,255,.08); --border-2:rgba(255,255,255,.16);
+  --text:#e6ebf5; --muted:#97a3bb; --dim:#66728c;
+  --a1:#2dd4bf; --a2:#3b82f6; --a3:#8b5cf6;
+  --grad:linear-gradient(100deg,var(--a1),var(--a2) 52%,var(--a3));
+  --radius:16px; --maxw:1140px;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --display:"Sora","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(60rem 40rem at 8% -10%,rgba(59,130,246,.17),transparent 60%),
+  radial-gradient(48rem 34rem at 100% 18%,rgba(139,92,246,.13),transparent 60%),
+  radial-gradient(40rem 30rem at 50% 115%,rgba(45,212,191,.09),transparent 60%)}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.ic{width:18px;height:18px;flex:none}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+:focus-visible{outline:2px solid var(--a1);outline-offset:3px;border-radius:8px}
+
+/* ---------- Nav ---------- */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
+.nav.scrolled{background:rgba(7,11,20,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--border)}
+.nav .container{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--grad);display:grid;place-items:center;font-family:var(--display);font-size:12.5px;font-weight:700;color:#06101f}
+.nav-links{display:flex;gap:28px}
+.nav-links a{font-size:14px;color:var(--muted);transition:color .2s;position:relative}
+.nav-links a:hover,.nav-links a.active{color:var(--text)}
+.nav-links a.active::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;border-radius:2px;background:var(--grad)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.menu-toggle{display:none;width:40px;height:40px;border-radius:10px;border:1px solid var(--border);background:transparent;color:var(--text);cursor:pointer;place-items:center}
+
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font:600 14px/1 var(--font);border:1px solid var(--border);background:transparent;color:var(--text);cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--grad);color:#06101f;border-color:transparent}
+.btn-primary:hover{box-shadow:0 12px 30px -10px rgba(59,130,246,.65)}
+.btn-ghost:hover{background:var(--surface-2);border-color:var(--border-2)}
+.btn-sm{padding:9px 16px;font-size:13px}
+
+/* ---------- Sections ---------- */
+section{padding:104px 0}
+.section-head{max-width:700px;margin-bottom:46px}
+.kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--a1);font-weight:600;margin-bottom:12px}
+h2{font-family:var(--display);font-size:clamp(28px,3.6vw,40px);line-height:1.15;letter-spacing:-.02em;font-weight:700}
+.section-head p{color:var(--muted);margin-top:14px;font-size:16.5px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;transition:border-color .25s,background .25s,transform .25s}
+.card:hover{border-color:var(--border-2);background:rgba(255,255,255,.045)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{font-size:12px;font-weight:500;color:#c3cde0;background:var(--surface-2);border:1px solid var(--border);padding:4px 10px;border-radius:999px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:500;color:#c7d2fe;background:rgba(99,102,241,.12);border:1px solid rgba(99,102,241,.3);padding:4px 11px;border-radius:999px;white-space:nowrap}
+
+/* ---------- Hero ---------- */
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 72px}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+.eyebrow{color:var(--a1);font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+.hero-name{font-family:var(--display);font-size:clamp(44px,7vw,78px);line-height:1.04;letter-spacing:-.035em;margin:12px 0 14px;font-weight:700}
+.hero-role{font-size:clamp(18px,2.2vw,24px);color:#a5b4fc;font-weight:500;min-height:1.6em}
+.caret{display:inline-block;width:2px;height:1.05em;background:var(--a1);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero-summary{color:var(--muted);max-width:570px;margin:22px 0 32px;font-size:16.5px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.socials{display:flex;gap:10px;margin-top:32px}
+.social{width:42px;height:42px;border-radius:50%;border:1px solid var(--border);display:grid;place-items:center;color:var(--muted);transition:color .2s,border-color .2s,transform .2s}
+.social:hover{color:var(--text);border-color:var(--a2);transform:translateY(-2px)}
+.hero-photo{position:relative;display:grid;place-items:center}
+.avatar-ring{width:min(340px,78vw);aspect-ratio:1;border-radius:50%;padding:4px;background:conic-gradient(from 200deg,var(--a1),var(--a2),var(--a3),var(--a1));box-shadow:0 0 90px -12px rgba(59,130,246,.45)}
+.avatar{width:100%;height:100%;border-radius:50%;border:6px solid var(--bg);background:radial-gradient(circle at 30% 25%,#1c2744,#0b1120 70%);display:grid;place-items:center;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover;transform:scale(1.35);transform-origin:51% 9%}
+.avatar span{font-family:var(--display);font-size:clamp(64px,9vw,108px);font-weight:700;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-.04em}
+.float-badge{position:absolute;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;background:rgba(14,20,36,.88);border:1px solid var(--border);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:13px;font-weight:500;white-space:nowrap;box-shadow:0 12px 30px -14px rgba(0,0,0,.7);animation:float 6s ease-in-out infinite}
+.float-badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--a1);box-shadow:0 0 10px var(--a1)}
+.float-badge.b2::before{background:var(--a3);box-shadow:0 0 10px var(--a3)}
+.b1{top:9%;left:-6%}
+.b2{bottom:9%;right:-4%;animation-delay:-3s}
+@keyframes float{50%{transform:translateY(-10px)}}
+.scroll-cue{display:flex;justify-content:center;margin-top:56px}
+.scroll-cue span{width:24px;height:38px;border:2px solid var(--border-2);border-radius:14px;position:relative}
+.scroll-cue span::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--muted);animation:cue 1.8s ease-in-out infinite}
+@keyframes cue{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:start}
+.about-text p{color:var(--muted);font-size:16.5px}
+.about-text p+p{margin-top:16px}
+.about-text strong{color:var(--text);font-weight:600}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.stat{padding:26px 22px}
+.stat-v{font-family:var(--display);font-size:42px;font-weight:700;line-height:1;letter-spacing:-.03em}
+.stat-l{color:var(--muted);font-size:14px;margin-top:10px;line-height:1.45}
+
+/* ---------- Skills ---------- */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.skill-head{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.skill-icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:var(--a1);background:linear-gradient(135deg,rgba(45,212,191,.16),rgba(139,92,246,.16));border:1px solid var(--border)}
+.skill-icon .ic{width:22px;height:22px}
+.skill-head h3{font-family:var(--display);font-size:17px;font-weight:600}
+
+/* ---------- Experience ---------- */
+.timeline{position:relative;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;border-radius:2px;background:linear-gradient(var(--a1),var(--a2),var(--a3),transparent)}
+.tl-item{position:relative}
+.tl-item+.tl-item{margin-top:22px}
+.tl-dot{position:absolute;left:-32px;top:28px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--a2);box-shadow:0 0 0 5px rgba(59,130,246,.14)}
+.tl-card{padding:26px 28px}
+.tl-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.tl-head h3{font-family:var(--display);font-size:20px;font-weight:600;letter-spacing:-.01em}
+.tl-org{color:var(--a1);font-weight:500;margin-top:2px}
+.tl-meta{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.tl-loc{display:flex;align-items:center;gap:6px;color:var(--dim);font-size:13px}
+.tl-loc .ic{width:14px;height:14px}
+.tl-sum{color:var(--muted);margin:14px 0 12px}
+.ticks{display:grid;gap:9px;margin:14px 0 18px}
+.ticks li{position:relative;padding-left:26px;color:#c5cee0;font-size:15px}
+.ticks li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;background:rgba(45,212,191,.14);border:1px solid rgba(45,212,191,.45)}
+.ticks li::after{content:"";position:absolute;left:4.5px;top:11px;width:5px;height:3px;border-left:1.6px solid var(--a1);border-bottom:1.6px solid var(--a1);transform:rotate(-45deg)}
+
+/* ---------- Projects ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filter{font:500 13px/1 var(--font);color:var(--muted);background:transparent;border:1px solid var(--border);padding:9px 15px;border-radius:999px;cursor:pointer;transition:all .2s}
+.filter:hover{color:var(--text);border-color:var(--border-2)}
+.filter[aria-pressed="true"]{color:#06101f;background:var(--grad);border-color:transparent}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}
+.project{display:flex;flex-direction:column;gap:12px}
+.project:hover{transform:translateY(-4px)}
+.project-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.project-org{font-size:12.5px;color:var(--dim);text-align:right}
+.project h3{font-family:var(--display);font-size:18.5px;font-weight:600;letter-spacing:-.01em;line-height:1.3}
+.project p{color:var(--muted);font-size:14.5px;flex:1}
+.status{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;white-space:nowrap}
+.status::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.s-live{color:#34d399;background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.3)}
+.s-dev{color:#fbbf24;background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.3)}
+.s-done{color:#60a5fa;background:rgba(96,165,250,.1);border:1px solid rgba(96,165,250,.3)}
+.project.is-hidden{display:none}
+.more{margin-top:56px}
+.more-title{font-family:var(--display);font-size:20px;font-weight:600;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.more-title::after{content:"";flex:1;height:1px;background:var(--border)}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.more-item{padding:18px 20px}
+.more-item h4{font-size:15.5px;font-weight:600;margin-bottom:4px}
+.more-item p{color:var(--muted);font-size:14px;margin-bottom:12px}
+.more-item .tag{font-size:11.5px;padding:3px 9px}
+
+/* ---------- Learning ---------- */
+.learn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.learn-card h3{display:flex;align-items:center;gap:12px;font-family:var(--display);font-size:17px;font-weight:600;margin-bottom:18px}
+.learn-list{display:grid;gap:14px}
+.learn-list li{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+.learn-list li:last-child{border-bottom:0;padding-bottom:0}
+.learn-list b{display:block;font-weight:600;font-size:15px}
+.learn-list small{color:var(--dim);font-size:13px}
+
+/* ---------- Contact ---------- */
+.contact-wrap{text-align:center}
+.contact-wrap .section-head{margin:0 auto 44px}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;text-align:left}
+.contact-card{display:flex;gap:14px;align-items:flex-start}
+.contact-card .skill-icon{flex:none}
+.contact-card small{display:block;color:var(--dim);font-size:12.5px;text-transform:uppercase;letter-spacing:.12em;font-weight:600}
+.contact-card .val{font-weight:500;word-break:break-word}
+.copy-btn{margin-top:8px;display:inline-flex;align-items:center;gap:6px;font:500 12.5px/1 var(--font);color:var(--muted);background:transparent;border:1px solid var(--border);padding:6px 10px;border-radius:8px;cursor:pointer}
+.copy-btn:hover{color:var(--text);border-color:var(--border-2)}
+.copy-btn .ic{width:14px;height:14px}
+.contact-cta{margin-top:40px}
+footer{border-top:1px solid var(--border);padding:28px 0;color:var(--dim);font-size:13.5px}
+footer .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  .float-badge,.caret,.scroll-cue span::after{animation:none}
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-photo{order:-1}
+  .avatar-ring{width:min(220px,60vw)}
+  .float-badge{display:none}
+  .about-grid{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  .menu-toggle{display:grid}
+  .nav-links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:rgba(7,11,20,.97);border-bottom:1px solid var(--border);padding:8px 24px 16px}
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:12px 0;font-size:15px}
+  .nav-links a.active::after{display:none}
+  .nav .btn-sm{display:none}
+  section{padding:80px 0}
+  .hero{padding-top:104px;min-height:auto}
+  .scroll-cue{display:none}
+}
+@media (max-width:520px){
+  .stats{grid-template-columns:1fr 1fr;gap:12px}
+  .stat{padding:20px 16px}
+  .stat-v{font-size:34px}
+  .projects-grid,.skills-grid,.more-grid{grid-template-columns:1fr}
+  .tl-card{padding:22px 20px}
+  .tl-meta{align-items:flex-start}
+  .timeline{padding-left:26px}
+  .tl-dot{left:-24px}
+  .timeline::before{left:5px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container">
+    <a href="#home" class="brand" aria-label="Back to top">
+      <span class="brand-mark" id="brandMark">KA</span>
+      <span data-bind="name"></span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#learning">Learning</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn-primary btn-sm" id="resumeBtn" href="#" target="_blank" rel="noopener"><span id="resumeIcon"></span>Resume</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Hi, I'm</p>
+          <h1 class="hero-name"><span class="grad-text" data-bind="name"></span></h1>
+          <p class="hero-role" aria-live="polite"><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero-summary" data-bind="summary"></p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#contact">Get in touch <span id="ctaArrow"></span></a>
+            <a class="btn btn-ghost" href="#projects">View projects</a>
+          </div>
+          <div class="socials" id="heroSocials"></div>
+        </div>
+        <div class="hero-photo">
+          <div class="avatar-ring"><div class="avatar" id="avatar"></div></div>
+          <div class="float-badge b1" id="badge1"></div>
+          <div class="float-badge b2" id="badge2"></div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About"><span></span></a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">About me</p>
+        <h2 data-bind="aboutTitle"></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal" id="aboutText"></div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Skills</p>
+        <h2>Tools I use to build &amp; automate</h2>
+        <p>Low-code where it's fastest, code where it's needed — and enough ERP and plant-floor knowledge to get the data right.</p>
+      </div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Experience</p>
+        <h2>My professional journey</h2>
+        <p>From plastics R&amp;D to business applications — building the systems I used to wish we had.</p>
+      </div>
+      <div class="timeline" id="timeline"></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Projects</p>
+        <h2>Selected work &amp; solutions</h2>
+        <p>Business apps, ERP integrations and tools I've designed and delivered end to end.</p>
+      </div>
+      <div class="filters reveal" id="filters" role="group" aria-label="Filter projects"></div>
+      <div class="projects-grid" id="projectGrid"></div>
+      <div class="more">
+        <h3 class="more-title reveal">More work</h3>
+        <div class="more-grid" id="moreGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEARNING -->
+  <section id="learning">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Learning &amp; certifications</p>
+        <h2>Grounded in continuous learning</h2>
+      </div>
+      <div class="learn-grid" id="learnGrid"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container contact-wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Contact</p>
+        <h2>Let's build something useful together</h2>
+        <p data-bind="contactNote"></p>
+      </div>
+      <div class="contact-grid" id="contactGrid"></div>
+      <div class="contact-cta reveal"><a class="btn btn-primary" id="sayHello" href="#">Say hello <span id="helloArrow"></span></a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <span>© <span id="year"></span> <span data-bind="name"></span></span>
+    <span>Built with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</span>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   EDIT YOUR CONTENT HERE — everything on the page is rendered from this.
+   Leave a field as "" to hide it (e.g. phone, location, resumeUrl).
+   ===================================================================== */
+const PROFILE = {
+  name: "Kerolos Atef",
+  photo: "657a3507-1277-4af6-bab8-0512149e4286.jfif",   // profile picture, stored next to index.html
+  resumeUrl: "",          // e.g. "Kerolos-Atef-CV.pdf" — hidden while empty
+
+  roles: [
+    "Senior Power Platform & SharePoint Developer",
+    "SharePoint & SPFx Developer",
+    "D365 F&O Automation",
+    "Business Applications Builder"
+  ],
+
+  summary: "I build Power Apps, Power Automate flows and SharePoint solutions that turn manual, paper-based processes into connected systems — many of them wired straight into Dynamics 365 Finance & Operations. I started in plastics manufacturing R&D, so I design for how operations actually run.",
+
+  heroBadges: ["Power Apps · Power Automate", "D365 F&O · SAP MM/QM"],
+
+  aboutTitle: "Bridging plant operations and enterprise systems",
+  about: [
+    "I'm a Power Platform developer at Alesayi Holding, where I built and run a SharePoint-based ERP Hub of twelve live business apps — from D365 access requests and spare-part creation to onboarding, travel and petty cash — all tied together with Power Automate approvals and notifications.",
+    "My path is a little different: I started as an R&D engineer in thin-wall injection molding and in-mold labeling for food packaging, working in SAP MM and QM. That experience shapes how I build — forms that match the ERP field for field, validation that catches master-data errors before they reach D365, and workflows that fit the people who use them."
+  ],
+
+  stats: [
+    { value: "12", label: "Live apps on the ERP Hub I built and run" },
+    { value: "27", label: "D365 F&O modules mapped for access requests" },
+    { value: "2",  label: "ERPs in my toolkit — D365 F&O and SAP" },
+    { value: "5",  label: "Plants covered by my SAP-fed KPI model" }
+  ],
+
+  skills: [
+    { title: "Power Platform", icon: "apps",
+      items: ["Power Apps (Canvas)", "Power Automate", "Power Fx", "Dataverse", "Copilot Studio", "Power Apps YAML source"] },
+    { title: "SharePoint & Microsoft 365", icon: "layers",
+      items: ["SharePoint Online", "SPFx web parts (.sppkg)", "Microsoft Lists", "Office Scripts", "Excel Online", "Outlook & Teams approvals"] },
+    { title: "ERP & Business Systems", icon: "database",
+      items: ["D365 Finance & Operations", "D365 security roles", "Product creation & release", "SAP MM", "SAP QM", "Master data design"] },
+    { title: "Low-code, Web & Code", icon: "code",
+      items: ["Airtable (bases, Interfaces)", "Python (PyQt5, OpenCV)", "HTML / CSS / JavaScript", "WordPress (PHP)", "OData & REST", "Workflow expressions"] },
+    { title: "Manufacturing & R&D", icon: "factory",
+      items: ["Thin-wall injection molding", "In-mold labeling (IML)", "Film & resin evaluation", "Trial management", "Stage-gate NPD", "KPI modelling in Excel"] },
+    { title: "AI & Delivery", icon: "spark",
+      items: ["AI-assisted development", "Custom AI agent skills", "Copilot Studio agents", "Visio process maps", "SOPs & work instructions", "Training design"] }
+  ],
+
+  experience: [
+    { role: "Power Platform Developer",
+      org: "Alesayi Holding — Al Esayi Beverages",
+      period: "Sep 2025 — Present",
+      location: "",
+      summary: "Design, build and run the business applications behind ERP support, HR and operations requests.",
+      bullets: [
+        "Built and run the ERP Hub (ERP Support Center) on SharePoint: 12 live apps including Training Center, Change Request Center, ERP Access Request, Employee Onboarding, Travel Request, Petty Cash and IT Assets; the training workflow is used company-wide.",
+        "Developed the D365 F&O Access Request app in Power Apps with a 225-item menu catalog across 27 modules, multi-stage approvals and a downloadable approval PDF; migrated its backend from Dataverse to Microsoft Lists.",
+        "Automated spare-part and finished-good item creation: requests are validated in the app, approved, then created and released in D365 F&O by Power Automate.",
+        "Define D365 F&O security roles for access requests and keep app forms aligned field for field with D365 requirements.",
+        "Delivered the STREAM NPD stage-gate platform for R&D project management, with its SOP, work instruction and user guide.",
+        "Package and deploy SPFx web parts (.sppkg) and own the company's IT Digital Gate SharePoint site."
+      ],
+      tags: ["Power Apps", "Power Automate", "SharePoint", "SPFx", "D365 F&O", "Airtable"] },
+    { role: "Senior R&D Engineer · R&D Engineer",
+      org: "YES PAC Packaging Solutions",
+      period: "Jan 2023 — Sep 2025",
+      location: "",
+      summary: "R&D for thin-wall, injection-molded and in-mold-labeled food packaging.",
+      bullets: [
+        "Product and process development for thin-wall injection molding and in-mold labeling (IML) for food packaging.",
+        "Planned and ran mold, material and label trials, and evaluated suppliers' films and resins.",
+        "Worked in SAP QM and MM for quality and materials management.",
+        "Promoted from R&D Engineer to Senior R&D Engineer."
+      ],
+      tags: ["Injection molding", "IML", "SAP MM", "SAP QM", "Trials"] },
+    { role: "Freelance Developer & L&D Consultant",
+      org: "Independent · Skillup MENA",
+      period: "Alongside full-time roles",
+      location: "",
+      summary: "Power Platform, SharePoint, Airtable and web projects, plus learning & development work for MENA clients.",
+      bullets: [
+        "Built tools for injection-molding and IML operations: a Power Apps trial management system and an SAP-fed KPI tracker covering five plants.",
+        "Developing a bilingual Arabic/English recruitment website on WordPress for Jeddah Gate Agency, with a custom theme and core plugin that make it reusable as a template.",
+        "Built a prepress inspection application in Python (PyQt5, OpenCV) with overprint preview and secure sign-in, now also running as a web app.",
+        "Under Skillup MENA: instructional design, training proposals and branded learning materials, including a government health-sector training programme in Saudi Arabia."
+      ],
+      tags: ["Power Apps", "Airtable", "WordPress", "Python", "Instructional design"] }
+  ],
+
+  projectFilters: [
+    { id: "all", label: "All" },
+    { id: "pp",  label: "Power Platform" },
+    { id: "sp",  label: "SharePoint & SPFx" },
+    { id: "erp", label: "D365 / ERP" },
+    { id: "web", label: "Airtable, Web & Python" },
+    { id: "mfg", label: "Manufacturing" }
+  ],
+
+  // status: "Live" | "In development" | "Delivered"
+  projects: [
+    { title: "ERP Hub — Delivery Excellence Portal", org: "Alesayi Holding", status: "Live", cats: ["sp", "pp", "erp"],
+      description: "A SharePoint portal that brings twelve live business apps under one roof — training, change requests, ERP access, onboarding, travel, employee profiles, org structure, petty cash, spare parts, IT assets, FG creation and an ERP projects dashboard — with shared navigation, Power Automate approvals and a final approval document per request.",
+      tags: ["SharePoint Online", "SPFx", "Power Automate", "Microsoft Lists"] },
+    { title: "D365 F&O Access Request System", org: "Alesayi Holding", status: "Live", cats: ["pp", "erp"],
+      description: "Canvas app that replaces the paper ERP access form. Requesters pick module, function and menu item from a 225-item catalog across 27 D365 modules; requests move through manager and ERP review, can be returned and resubmitted, and end in a downloadable approval PDF. Backend migrated from Dataverse to Microsoft Lists.",
+      tags: ["Power Apps", "Power Fx", "Power Automate", "Microsoft Lists", "D365 F&O"] },
+    { title: "Spare Parts Auto Item Creation", org: "Alesayi Holding", status: "Live", cats: ["pp", "erp"],
+      description: "Request-to-ERP flow for spare parts: searchable lookup of 967 vendors, 38 destinations, auto-built descriptions and item codes, bulk Excel import, and a reviewer screen with per-line editing. Approved items are created and released in D365 F&O by Power Automate.",
+      tags: ["Power Apps", "Power Automate", "Office Scripts", "D365 F&O"] },
+    { title: "New FG Product Creation (D365)", org: "Alesayi Holding", status: "Live", cats: ["erp", "web", "sp"],
+      description: "Cross-department finished-good creation with forms that mirror D365 Products and Released products field for field. Power Automate reads the last item in the series and issues the next 12-digit FG number, so nobody picks codes by hand. Packaged as an SPFx app for the ERP Hub.",
+      tags: ["Airtable", "Power Automate", "SPFx", "D365 F&O"] },
+    { title: "STREAM NPD Stage-Gate Platform", org: "Alesayi Holding — R&D", status: "Live", cats: ["pp", "web"],
+      description: "R&D project management from new project brief to launch: CPS task schedules by project type (innovation, renovation, sourcing, regulatory and more) and gate approvals through Power Automate. First built in Power Apps on SharePoint, then rebuilt on Airtable Interfaces; shipped with an SOP, work instruction and user guide.",
+      tags: ["Airtable", "Power Automate", "Power Apps", "Stage-gate"] },
+    { title: "Trial Management System", org: "IML / injection-molding plant", status: "Delivered", cats: ["pp", "mfg"],
+      description: "Six-screen Power Apps solution on Dataverse that digitizes molding and label trials end to end, with automatic scoring of lab evaluations.",
+      tags: ["Power Apps", "Dataverse", "Power Fx"] },
+    { title: "Manufacturing KPI Tracker", org: "Injection molding / IML", status: "Delivered", cats: ["mfg"],
+      description: "Excel model that turns raw SAP job-order exports into tonnage, ton-per-manpower and plant benchmarks across five plants — 11 sheets, 25,000+ formulas, and only three manual steps per cycle.",
+      tags: ["Excel", "SAP", "KPI design"] },
+    { title: "Prepress Inspection Software", org: "Independent", status: "In development", cats: ["web"],
+      description: "Python desktop app (PyQt5, OpenCV) for print-proof checks: image alignment and overprint preview via Ghostscript and PyMuPDF, role-based sign-in with PBKDF2 hashing, and a Windows installer. Now also a web app with accounts and an admin dashboard, deployed on Render.",
+      tags: ["Python", "OpenCV", "PyQt5", "Render"] },
+    { title: "Jeddah Gate Agency Website", org: "Freelance", status: "In development", cats: ["web"],
+      description: "Bilingual Arabic/English recruitment site on WordPress with a custom theme and core plugin. Everything is admin-controlled so it can be redeployed for other companies; adds an SEO & AI search center and a request-tracking workflow.",
+      tags: ["WordPress", "PHP", "JavaScript", "SEO"] }
+  ],
+
+  more: [
+    { title: "Co-packing SKU Management (in development)", text: "SPFx web part built from the co-packing ERP interface requirements, with forms aligned to D365 F&O.", tags: ["SPFx", "D365 F&O"] },
+    { title: "Training Center & Sign-off", text: "Company-wide training requests, with direct managers confirming attendance.", tags: ["SharePoint", "Power Automate"] },
+    { title: "Change Request Center", text: "Change requests from creation through review, assignment and closure, with full history.", tags: ["SharePoint", "Power Automate"] },
+    { title: "Employee Onboarding", text: "Staged onboarding linked to each employee's training, sign-off and ERP access records.", tags: ["SharePoint", "Power Automate"] },
+    { title: "Travel Request", text: "Cost, per diem and documents, with three-level manager approval by email.", tags: ["SharePoint", "Power Automate"] },
+    { title: "Petty Cash", text: "Multi-currency (USD, EGP, SAR) expense lines with several invoices per request.", tags: ["SharePoint", "Power Automate"] },
+    { title: "IT Assets & Purchase Requests", text: "Asset register and assignment, plus purchases routed requester → manager → Group CIO.", tags: ["SharePoint", "Power Automate"] },
+    { title: "Organization Structure & Profiles", text: "Org units, titles and employee profiles linked across travel, onboarding and timesheets.", tags: ["SharePoint", "Power Automate"] },
+    { title: "Excel import & D365 creation flows", text: "Flows that parse uploaded Excel files, wait for approval and chain D365 create and release steps.", tags: ["Power Automate", "D365 F&O"] },
+    { title: "IML film & PP resin benchmarks", text: "Cross-supplier comparison of 18 IML films and PP grades for thin-wall molding.", tags: ["Excel", "Materials"] },
+    { title: "AI agent skills toolkit", text: "Reusable AI skills for Power Apps YAML, Power Automate node JSON and Visio process flows.", tags: ["AI", "Power Platform"] },
+    { title: "Process maps & controlled documents", text: "Swimlane process maps, SOPs and work instructions for R&D and mold development.", tags: ["Visio", "Word"] }
+  ],
+
+  certifications: [
+    { name: "PL-900 · Power Platform Fundamentals", issuer: "Microsoft", status: "Planned" },
+    { name: "PL-200 · Power Platform Functional Consultant", issuer: "Microsoft", status: "Planned" }
+  ],
+  // Add your degree here, e.g.
+  // { degree: "B.Sc. in …", school: "…", period: "20XX — 20XX" }
+  education: [],
+  languages: [
+    { name: "Arabic", level: "Native" },
+    { name: "English", level: "Fluent" }
+  ],
+  erpExperience: [
+    { name: "Dynamics 365 F&O", note: "Security roles, product creation & release" },
+    { name: "SAP", note: "MM and QM modules" }
+  ],
+
+  contactNote: "Open to collaborations and freelance projects around Power Platform, SharePoint and ERP automation. Send a message and I'll get back to you.",
+  contact: {
+    email: "Kerolos_atef@aucegypt.edu",
+    linkedin: "",   // e.g. "https://www.linkedin.com/in/your-handle"
+    github: "https://github.com/Kerolos-Atef",
+    phone: "+20 128 493 8278",
+    whatsapp: "201284938278",   // digits only, used for the wa.me link
+    location: ""    // e.g. "Cairo, Egypt"
+  }
+};
+/* =========================== END OF CONTENT =========================== */
+
+const ICONS = {
+  apps: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
+  layers: '<path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 12 10 5 10-5"/><path d="m2 17 10 5 10-5"/>',
+  database: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+  code: '<path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/><path d="m14 4-4 16"/>',
+  factory: '<path d="M3 21V10l5 3.5V10l5 3.5V10l8 4.5V21z"/><path d="M7 17h2M12 17h2M17 17h2"/>',
+  spark: '<path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/>',
+  mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>',
+  linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a2.5 2.5 0 0 1 5 0V17"/>',
+  git: '<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="7" r="2"/><path d="M6 7v10M18 9c0 5-7 4-11 8.5"/>',
+  pin: '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+  phone: '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>',
+  copy: '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>',
+  check: '<path d="m5 12 5 5L20 7"/>',
+  arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+  download: '<path d="M12 3v12M7 10l5 5 5-5M5 21h14"/>',
+  award: '<circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/>',
+  cap: '<path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/>',
+  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+  menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+  close: '<path d="M6 6l12 12M18 6 6 18"/>'
+};
+const icon = (n) => `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n] || ""}</svg>`;
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const $ = (s) => document.querySelector(s);
+const tags = (arr) => `<div class="tags">${(arr || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>`;
+const statusClass = (s) => /live/i.test(s) ? "s-live" : /dev|progress/i.test(s) ? "s-dev" : "s-done";
+
+function socialLinks(c) {
+  const out = [];
+  if (c.email) out.push({ href: "mailto:" + c.email, icon: "mail", label: "Email" });
+  if (c.linkedin) out.push({ href: c.linkedin, icon: "linkedin", label: "LinkedIn", ext: true });
+  if (c.github) out.push({ href: c.github, icon: "git", label: "GitHub", ext: true });
+  if (c.whatsapp) out.push({ href: "https://wa.me/" + c.whatsapp, icon: "phone", label: "WhatsApp", ext: true });
+  return out;
+}
+
+function render() {
+  const P = PROFILE;
+  document.querySelectorAll("[data-bind]").forEach(el => { if (P[el.dataset.bind]) el.textContent = P[el.dataset.bind]; });
+  document.title = `${P.name} — Senior Power Platform & SharePoint Developer`;
+
+  const initials = P.name.split(/\s+/).map(w => w[0]).slice(0, 2).join("").toUpperCase();
+  $("#brandMark").textContent = initials;
+  $("#avatar").innerHTML = P.photo ? `<img src="${esc(P.photo)}" alt="${esc(P.name)}">` : `<span>${esc(initials)}</span>`;
+  $("#badge1").textContent = P.heroBadges[0] || "";
+  $("#badge2").textContent = P.heroBadges[1] || "";
+  $("#ctaArrow").innerHTML = icon("arrow");
+  $("#helloArrow").innerHTML = icon("arrow");
+  $("#menuToggle").innerHTML = icon("menu");
+
+  const rb = $("#resumeBtn");
+  if (P.resumeUrl) { rb.href = P.resumeUrl; $("#resumeIcon").innerHTML = icon("download"); } else rb.remove();
+
+  $("#heroSocials").innerHTML = socialLinks(P.contact).map(l =>
+    `<a class="social" href="${esc(l.href)}" aria-label="${esc(l.label)}"${l.ext ? ' target="_blank" rel="noopener"' : ""}>${icon(l.icon)}</a>`).join("");
+
+  $("#aboutText").innerHTML = P.about.map(p => `<p>${esc(p)}</p>`).join("");
+  $("#stats").innerHTML = P.stats.map(s =>
+    `<div class="card stat reveal"><div class="stat-v grad-text">${esc(s.value)}</div><div class="stat-l">${esc(s.label)}</div></div>`).join("");
+
+  $("#skillsGrid").innerHTML = P.skills.map(g => `
+    <div class="card reveal">
+      <div class="skill-head"><span class="skill-icon">${icon(g.icon)}</span><h3>${esc(g.title)}</h3></div>
+      ${tags(g.items)}
+    </div>`).join("");
+
+  $("#timeline").innerHTML = P.experience.map(x => `
+    <article class="tl-item reveal">
+      <span class="tl-dot" aria-hidden="true"></span>
+      <div class="card tl-card">
+        <div class="tl-head">
+          <div><h3>${esc(x.role)}</h3><p class="tl-org">${esc(x.org)}</p></div>
+          <div class="tl-meta"><span class="pill">${esc(x.period)}</span>${x.location ? `<span class="tl-loc">${icon("pin")}${esc(x.location)}</span>` : ""}</div>
+        </div>
+        ${x.summary ? `<p class="tl-sum">${esc(x.summary)}</p>` : ""}
+        <ul class="ticks">${x.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
+        ${tags(x.tags)}
+      </div>
+    </article>`).join("");
+
+  $("#filters").innerHTML = P.projectFilters.map((f, i) =>
+    `<button class="filter" type="button" data-filter="${esc(f.id)}" aria-pressed="${i === 0}">${esc(f.label)}</button>`).join("");
+  $("#projectGrid").innerHTML = P.projects.map(p => `
+    <article class="card project reveal" data-cats="${esc(p.cats.join(" "))}">
+      <div class="project-top"><span class="status ${statusClass(p.status)}">${esc(p.status)}</span><span class="project-org">${esc(p.org)}</span></div>
+      <h3>${esc(p.title)}</h3>
+      <p>${esc(p.description)}</p>
+      ${tags(p.tags)}
+    </article>`).join("");
+  $("#moreGrid").innerHTML = P.more.map(m => `
+    <div class="card more-item reveal"><h4>${esc(m.title)}</h4><p>${esc(m.text)}</p>${tags(m.tags)}</div>`).join("");
+
+  const learnCards = [];
+  learnCards.push(`
+    <div class="card learn-card reveal">
+      <h3><span class="skill-icon">${icon("award")}</span>Certifications</h3>
+      <ul class="learn-list">${P.certifications.map(c =>
+        `<li><div><b>${esc(c.name)}</b><small>${esc(c.issuer)}</small></div><span class="pill">${esc(c.status)}</span></li>`).join("")}</ul>
+    </div>`);
+  if (P.education.length) learnCards.push(`
+    <div class="card learn-card reveal">
+      <h3><span class="skill-icon">${icon("cap")}</span>Education</h3>
+      <ul class="learn-list">${P.education.map(e =>
+        `<li><div><b>${esc(e.degree)}</b><small>${esc(e.school)}</small></div>${e.period ? `<span class="pill">${esc(e.period)}</span>` : ""}</li>`).join("")}</ul>
+    </div>`);
+  learnCards.push(`
+    <div class="card learn-card reveal">
+      <h3><span class="skill-icon">${icon("database")}</span>ERP experience</h3>
+      <ul class="learn-list">${P.erpExperience.map(e =>
+        `<li><div><b>${esc(e.name)}</b><small>${esc(e.note)}</small></div></li>`).join("")}</ul>
+    </div>`);
+  learnCards.push(`
+    <div class="card learn-card reveal">
+      <h3><span class="skill-icon">${icon("globe")}</span>Languages</h3>
+      <ul class="learn-list">${P.languages.map(l =>
+        `<li><div><b>${esc(l.name)}</b></div><span class="pill">${esc(l.level)}</span></li>`).join("")}</ul>
+    </div>`);
+  $("#learnGrid").innerHTML = learnCards.join("");
+
+  const c = P.contact, cards = [];
+  if (c.email) cards.push(`
+    <div class="card contact-card reveal"><span class="skill-icon">${icon("mail")}</span>
+      <div><small>Email</small><a class="val" href="mailto:${esc(c.email)}">${esc(c.email)}</a><br>
+      <button class="copy-btn" type="button" id="copyEmail">${icon("copy")}<span>Copy email</span></button></div></div>`);
+  if (c.linkedin) cards.push(`
+    <a class="card contact-card reveal" href="${esc(c.linkedin)}" target="_blank" rel="noopener"><span class="skill-icon">${icon("linkedin")}</span>
+      <div><small>LinkedIn</small><span class="val">${esc(c.linkedin.replace(/^https?:\/\/(www\.)?/, ""))}</span></div></a>`);
+  if (c.github) cards.push(`
+    <a class="card contact-card reveal" href="${esc(c.github)}" target="_blank" rel="noopener"><span class="skill-icon">${icon("git")}</span>
+      <div><small>GitHub</small><span class="val">${esc(c.github.replace(/^https?:\/\/(www\.)?/, ""))}</span></div></a>`);
+  if (c.phone) cards.push(`
+    <a class="card contact-card reveal" href="${c.whatsapp ? "https://wa.me/" + esc(c.whatsapp) : "tel:" + esc(c.phone.replace(/\s/g, ""))}"${c.whatsapp ? ' target="_blank" rel="noopener"' : ""}><span class="skill-icon">${icon("phone")}</span>
+      <div><small>${c.whatsapp ? "Phone · WhatsApp" : "Phone"}</small><span class="val">${esc(c.phone)}</span></div></a>`);
+  if (c.location) cards.push(`
+    <div class="card contact-card reveal"><span class="skill-icon">${icon("pin")}</span>
+      <div><small>Location</small><span class="val">${esc(c.location)}</span></div></div>`);
+  $("#contactGrid").innerHTML = cards.join("");
+  if (cards.length < 3) $("#contactGrid").style.cssText = "max-width:" + (cards.length * 380) + "px;margin:0 auto";
+  const hello = $("#sayHello");
+  if (c.email) hello.href = "mailto:" + c.email; else hello.parentElement.remove();
+
+  $("#year").textContent = new Date().getFullYear();
+}
+
+function wire() {
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  // Typed roles
+  const el = $("#typed"), words = PROFILE.roles;
+  if (reduce || words.length < 2) el.textContent = words[0] || "";
+  else {
+    let w = 0, i = 0, del = false;
+    (function tick() {
+      const word = words[w];
+      el.textContent = word.slice(0, i);
+      if (!del && i < word.length) { i++; setTimeout(tick, 65); }
+      else if (!del) { del = true; setTimeout(tick, 1700); }
+      else if (i > 0) { i--; setTimeout(tick, 32); }
+      else { del = false; w = (w + 1) % words.length; setTimeout(tick, 300); }
+    })();
+  }
+
+  // Nav background + active link
+  const nav = $("#nav");
+  const onScroll = () => nav.classList.toggle("scrolled", scrollY > 20);
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  const links = [...document.querySelectorAll(".nav-links a")];
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) links.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+    });
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  document.querySelectorAll("main section[id]").forEach(s => spy.observe(s));
+
+  // Mobile menu
+  const toggle = $("#menuToggle"), menu = $("#navLinks");
+  toggle.addEventListener("click", () => {
+    const open = menu.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", open);
+    toggle.innerHTML = icon(open ? "close" : "menu");
+  });
+  links.forEach(a => a.addEventListener("click", () => {
+    menu.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); toggle.innerHTML = icon("menu");
+  }));
+
+  // Project filters
+  const btns = [...document.querySelectorAll(".filter")];
+  btns.forEach(b => b.addEventListener("click", () => {
+    btns.forEach(x => x.setAttribute("aria-pressed", x === b));
+    const f = b.dataset.filter;
+    document.querySelectorAll(".project").forEach(card => {
+      const show = f === "all" || card.dataset.cats.split(" ").includes(f);
+      card.classList.toggle("is-hidden", !show);
+      if (show) card.classList.add("in");
+    });
+  }));
+
+  // Copy email
+  const copy = $("#copyEmail");
+  if (copy) copy.addEventListener("click", async () => {
+    const email = PROFILE.contact.email;
+    try { await navigator.clipboard.writeText(email); }
+    catch { const t = document.createElement("textarea"); t.value = email; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); }
+    copy.innerHTML = icon("check") + "<span>Copied</span>";
+    setTimeout(() => copy.innerHTML = icon("copy") + "<span>Copy email</span>", 1800);
+  });
+
+  // Reveal on scroll
+  const items = document.querySelectorAll(".reveal");
+  if (reduce || !("IntersectionObserver" in window)) items.forEach(n => n.classList.add("in"));
+  else {
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+    }), { threshold: 0.12 });
+    items.forEach(n => io.observe(n));
+  }
+}
+
+render();
+wire();
+</script>
+</body>
+</html>
