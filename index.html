@@ -191,6 +191,72 @@ h2{font-family:var(--display);font-size:clamp(28px,3.6vw,40px);line-height:1.15;
 .more-item p{color:var(--muted);font-size:14px;margin-bottom:12px}
 .more-item .tag{font-size:11.5px;padding:3px 9px}
 
+/* ---------- Digital Gate ---------- */
+.dg-feature{display:grid;grid-template-columns:1.45fr 1fr;gap:36px;align-items:start;margin-bottom:44px}
+.browser{display:block;width:100%;padding:0;text-align:left;cursor:zoom-in;border-radius:14px;overflow:hidden;border:1px solid var(--border-2);background:#0e1526;box-shadow:0 30px 60px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.02);transition:transform .35s,box-shadow .35s}
+.browser:hover{transform:translateY(-4px);box-shadow:0 36px 70px -30px rgba(59,130,246,.45)}
+.browser-bar{height:30px;display:flex;align-items:center;gap:6px;padding:0 12px;background:rgba(255,255,255,.04);border-bottom:1px solid var(--border)}
+.browser-bar i{width:10px;height:10px;border-radius:50%;background:#ff5f57}.browser-bar i:nth-child(2){background:#febc2e}.browser-bar i:nth-child(3){background:#28c840}
+.browser-bar span{margin-left:10px;font-size:11.5px;color:var(--dim)}
+.browser img{display:block;width:100%;height:auto}
+.dg-info h3{font-family:var(--display);font-size:24px;font-weight:700;letter-spacing:-.01em;line-height:1.25;margin-bottom:12px}
+.dg-info>p{color:var(--muted)}
+.dg-stats{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
+.dg-stat{display:flex;align-items:baseline;gap:8px;padding:10px 14px;border-radius:12px;background:var(--surface);border:1px solid var(--border)}
+.dg-stat b{font-family:var(--display);font-size:22px;font-weight:700}
+.dg-stat span{color:var(--muted);font-size:13px}
+.dg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.dg-card{padding:0;overflow:hidden;display:flex;flex-direction:column;text-align:left}
+.dg-card.is-hidden{display:none}
+.dg-thumb{position:relative;display:block;width:100%;padding:0;border:0;cursor:zoom-in;aspect-ratio:16/8.2;overflow:hidden;background:#0e1526;border-bottom:1px solid var(--border)}
+.dg-count{position:absolute;left:10px;top:10px;z-index:1;font:600 11px/1 var(--font);padding:5px 9px;border-radius:999px;background:rgba(7,11,20,.8);color:#fff;border:1px solid var(--border-2)}
+.dg-screens{display:flex;flex-wrap:wrap;gap:6px}
+.dg-chip{display:inline-flex;align-items:center;gap:6px;font:500 12px/1.2 var(--font);padding:6px 10px;border-radius:8px;border:1px solid rgba(59,130,246,.35);background:rgba(59,130,246,.06);color:var(--text);cursor:zoom-in;transition:border-color .2s,background .2s,transform .2s}
+.dg-chip::before{content:"";width:10px;height:8px;border:1.5px solid currentColor;border-radius:2px;opacity:.55}
+.lb-btn[hidden]{display:none}
+.dg-chip:hover{border-color:var(--a2);background:rgba(59,130,246,.1);transform:translateY(-1px)}
+.dg-hub-label{margin:16px 0 8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--a1);font-weight:600}
+.dg-info .dg-screens{margin-bottom:16px}
+.dg-thumb img{width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.dg-card:hover .dg-thumb img{transform:scale(1.07)}
+.dg-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(7,11,20,.55));pointer-events:none}
+.dg-zoom{position:absolute;right:10px;bottom:10px;z-index:1;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:rgba(7,11,20,.75);border:1px solid var(--border-2);color:var(--text);opacity:0;transform:translateY(6px);transition:opacity .3s,transform .3s}
+.dg-zoom .ic{width:15px;height:15px}
+.dg-card:hover .dg-zoom{opacity:1;transform:none}
+.dg-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:9px;flex:1}
+.dg-group{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--a1);font-weight:600}
+.dg-card h3{font-family:var(--display);font-size:17px;font-weight:600;letter-spacing:-.01em;line-height:1.3}
+.dg-card p{color:var(--muted);font-size:14px;flex:1}
+.dg-note{display:flex;gap:10px;align-items:flex-start;margin-top:26px;color:var(--dim);font-size:13.5px}
+.dg-note .ic{color:var(--a1);margin-top:2px}
+.lb{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:28px 70px;background:rgba(4,7,14,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.lb.open{display:flex;animation:lbIn .25s ease}
+@keyframes lbIn{from{opacity:0}to{opacity:1}}
+.lb figure{margin:0;max-width:min(1320px,100%);animation:lbZoom .35s cubic-bezier(.2,.7,.2,1)}
+@keyframes lbZoom{from{transform:scale(.96);opacity:0}to{transform:none;opacity:1}}
+.lb img{display:block;width:100%;max-height:78vh;object-fit:contain;border-radius:12px;border:1px solid var(--border-2);background:#0e1526}
+.lb figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:14px;color:var(--muted);font-size:14px}
+.lb figcaption b{color:var(--text);font-family:var(--display);font-weight:600;margin-right:8px}
+.lb-btn{position:absolute;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--border-2);background:rgba(255,255,255,.05);color:var(--text);cursor:pointer;transition:background .2s}
+.lb-btn:hover{background:rgba(255,255,255,.12)}
+.lb-close{top:18px;right:18px}.lb-prev{left:14px;top:50%;margin-top:-22px}.lb-next{right:14px;top:50%;margin-top:-22px}
+.lb-prev .ic{transform:rotate(180deg)}
+@media (max-width:960px){.dg-feature{grid-template-columns:1fr}}
+@media (max-width:600px){.lb{padding:60px 12px 20px}.lb-prev,.lb-next{top:auto;bottom:14px;margin:0}.lb-prev{left:calc(50% - 54px)}.lb-next{right:calc(50% - 54px)}.lb figcaption{flex-direction:column;gap:4px}}
+
+.project.feature{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr;gap:30px;align-items:start}
+.pf-shots{display:flex;flex-direction:column;gap:12px;min-width:0}
+.pf-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pf-thumb{position:relative;padding:0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:#0e1526;cursor:zoom-in;aspect-ratio:16/7;transition:border-color .25s,transform .25s}
+.pf-thumb:hover{border-color:var(--a2);transform:translateY(-2px)}
+.pf-thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top left}
+.pf-thumb span{position:absolute;left:8px;bottom:7px;max-width:calc(100% - 16px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:600 11.5px/1.4 var(--font);color:#fff;background:rgba(7,11,20,.78);padding:2px 9px;border-radius:999px}
+.pf-body{display:flex;flex-direction:column;gap:12px;min-width:0}
+.pf-body>p{flex:none}
+.project.feature .ticks{margin:2px 0 4px}
+.project.feature .dg-stats{margin:4px 0}
+@media (max-width:860px){.project.feature{grid-template-columns:1fr}}
+
 /* ---------- Learning ---------- */
 .learn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
 .learn-card h3{display:flex;align-items:center;gap:12px;font-family:var(--display);font-size:17px;font-weight:600;margin-bottom:18px}
@@ -277,6 +343,7 @@ footer .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#digital-gate">Digital Gate</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#learning">Learning</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -353,6 +420,24 @@ footer .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:
     </div>
   </section>
 
+  <!-- DIGITAL GATE -->
+  <section id="digital-gate">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Featured project</p>
+        <h2>Alesayi IT Digital Gate</h2>
+        <p data-bind="dgIntro"></p>
+      </div>
+      <div class="dg-feature">
+        <button class="browser reveal" type="button" id="dgHero" aria-label="Enlarge the ERP Hub screenshot"></button>
+        <div class="dg-info reveal" id="dgInfo"></div>
+      </div>
+      <div class="filters reveal" id="dgFilters" role="group" aria-label="Filter Digital Gate apps"></div>
+      <div class="dg-grid" id="dgGrid"></div>
+      <p class="dg-note reveal" id="dgNote"></p>
+    </div>
+  </section>
+
   <!-- PROJECTS -->
   <section id="projects">
     <div class="container">
@@ -402,6 +487,13 @@ footer .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:
   </div>
 </footer>
 
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="Close"></button>
+  <button class="lb-btn lb-prev" type="button" id="lbPrev" aria-label="Previous screenshot"></button>
+  <figure><img id="lbImg" alt=""><figcaption><span id="lbCap"></span><span id="lbCount"></span></figcaption></figure>
+  <button class="lb-btn lb-next" type="button" id="lbNext" aria-label="Next screenshot"></button>
+</div>
+
 <script>
 /* =====================================================================
    EDIT YOUR CONTENT HERE — everything on the page is rendered from this.
@@ -425,12 +517,12 @@ const PROFILE = {
 
   aboutTitle: "Bridging plant operations and enterprise systems",
   about: [
-    "I'm a Power Platform developer at Alesayi Holding, where I built and run a SharePoint-based ERP Hub of twelve live business apps — from D365 access requests and spare-part creation to onboarding, travel and petty cash — all tied together with Power Automate approvals and notifications.",
+    "I'm a Power Platform developer at Alesayi Holding, where I built and run a SharePoint-based ERP Hub of 18 business apps — from D365 access requests and spare-part creation to onboarding, travel and petty cash — all tied together with Power Automate approvals and notifications.",
     "My path is a little different: I started as an R&D engineer in thin-wall injection molding and in-mold labeling for food packaging, working in SAP MM and QM. That experience shapes how I build — forms that match the ERP field for field, validation that catches master-data errors before they reach D365, and workflows that fit the people who use them."
   ],
 
   stats: [
-    { value: "12", label: "Live apps on the ERP Hub I built and run" },
+    { value: "18", label: "Apps on the ERP Hub I built and run" },
     { value: "27", label: "D365 F&O modules mapped for access requests" },
     { value: "2",  label: "ERPs in my toolkit — D365 F&O and SAP" },
     { value: "5",  label: "Plants covered by my SAP-fed KPI model" }
@@ -458,7 +550,7 @@ const PROFILE = {
       location: "",
       summary: "Design, build and run the business applications behind ERP support, HR and operations requests.",
       bullets: [
-        "Built and run the ERP Hub (ERP Support Center) on SharePoint: 12 live apps including Training Center, Change Request Center, ERP Access Request, Employee Onboarding, Travel Request, Petty Cash and IT Assets; the training workflow is used company-wide.",
+        "Built and run the ERP Hub (ERP Support Center) on SharePoint: 18 apps including Training Center, Change Request Center, ERP Access Request, Employee Onboarding, Travel Request, Petty Cash and IT Assets; the training workflow is used company-wide.",
         "Developed the D365 F&O Access Request app in Power Apps with a 225-item menu catalog across 27 modules, multi-stage approvals and a downloadable approval PDF; migrated its backend from Dataverse to Microsoft Lists.",
         "Automated spare-part and finished-good item creation: requests are validated in the app, approved, then created and released in D365 F&O by Power Automate.",
         "Define D365 F&O security roles for access requests and keep app forms aligned field for field with D365 requirements.",
@@ -466,18 +558,20 @@ const PROFILE = {
         "Package and deploy SPFx web parts (.sppkg) and own the company's IT Digital Gate SharePoint site."
       ],
       tags: ["Power Apps", "Power Automate", "SharePoint", "SPFx", "D365 F&O", "Airtable"] },
-    { role: "Senior R&D Engineer · R&D Engineer",
+    { role: "R&D Section Head · Senior R&D Engineer",
       org: "YES PAC Packaging Solutions",
       period: "Jan 2023 — Sep 2025",
       location: "",
-      summary: "R&D for thin-wall, injection-molded and in-mold-labeled food packaging.",
+      summary: "Headed R&D and the quality lab for thin-wall, injection-molded and in-mold-labeled food packaging.",
       bullets: [
+        "As R&D Section Head (Jan 2024 — Sep 2025), led a team of 10 across R&D and the quality lab, prepared the R&D budget and controlled spend, and reported team KPIs monthly.",
         "Product and process development for thin-wall injection molding and in-mold labeling (IML) for food packaging.",
         "Planned and ran mold, material and label trials, and evaluated suppliers' films and resins.",
+        "Built the Artwork Management System on Airtable for label artwork approval with customers and label printers; in use since July 2023 with 1,800+ approval requests.",
         "Worked in SAP QM and MM for quality and materials management.",
-        "Promoted from R&D Engineer to Senior R&D Engineer."
+        "Senior R&D Engineer (Jan — Dec 2023) before taking over the section."
       ],
-      tags: ["Injection molding", "IML", "SAP MM", "SAP QM", "Trials"] },
+      tags: ["Injection molding", "IML", "SAP MM", "SAP QM", "Trials", "Airtable"] },
     { role: "Freelance Developer & L&D Consultant",
       org: "Independent · Skillup MENA",
       period: "Alongside full-time roles",
@@ -492,29 +586,105 @@ const PROFILE = {
       tags: ["Power Apps", "Airtable", "WordPress", "Python", "Instructional design"] }
   ],
 
+  // Digital Gate gallery. Screenshots live in the screenshots/ folder.
+  digitalGate: {
+    intro: "The company's ERP Support Center on SharePoint: one hub where employees raise and track requests and the ERP team runs master data, access and projects. I designed, built and run it as site owner.",
+    hero: { title: "ERP Hub", shots: [{"img": "screenshots/dg-00-hub.jpg", "label": "Home", "text": "Hub home: side menu for every app, search across the site, apps and Google, quick links and live counters."}, {"img": "screenshots/hub-cp-theme.jpg", "label": "Site theme", "text": "Hub control panel: banner, menu, search, buttons and one colour theme that every app on the hub follows."}, {"img": "screenshots/hub-cp-flow.jpg", "label": "Approvals in Teams", "text": "One Power Automate approval flow for all apps, so approvers can answer from Teams, Outlook or the mobile app and the answer flows back into the app."}, {"img": "screenshots/hub-docs.jpg", "label": "Approved documents", "text": "Documents by app: the final approved PDF of every request, filed in a folder per request and searchable by type, department and legal entity."}] },
+    headline: "18 apps, one design system, one front door",
+    text: "Every request type in the company runs through the same hub: the same look, the same control panel and the same approval engine in Power Automate. Two of the apps write straight to Dynamics 365 Finance & Operations.",
+    stats: [
+      { value: "18", label: "apps on the hub" },
+      { value: "2", label: "apps writing to D365 F&O" },
+      { value: "9", label: "approved-PDF libraries" },
+      { value: "77", label: "screens below" }
+    ],
+    bullets: [
+      "One side menu, site-wide search and live counters for what's waiting on you",
+      "A control panel in every app for workflow, approvers, e-mails and look, with no code",
+      "Approvals answered in the app, in Teams, in Outlook or on mobile, with the approved PDF filed per request",
+      "An admin-only Security Center for app security and workflow, plus management reports across all apps"
+    ],
+    tags: ["SharePoint Online", "SPFx", "Power Automate", "Microsoft Lists", "D365 F&O"],
+    note: "Screenshots are from the live system. Names, codes, dates and other business data were scrambled and blurred before capture. Open a card to step through its request form, approval and control panel screens.",
+    groups: [
+      { id: "all", label: "All" },
+      { id: "erp", label: "ERP & master data" },
+      { id: "req", label: "Requests & approvals" },
+      { id: "fin", label: "Finance & procurement" },
+      { id: "prj", label: "Projects" },
+      { id: "ppl", label: "People" },
+      { id: "adm", label: "Reporting & security" }
+    ],
+    apps: [
+      {"title": "Chemical & Spare Parts D365 Creation", "group": "erp", "text": "New chemical, lubricant and spare-part items are named, checked for duplicates and coded automatically, approved by master data, then created and released in D365.", "tags": ["SPFx", "Power Automate", "D365 F&O"], "shots": [{"img": "screenshots/dg-01-spare-parts.jpg", "label": "Home", "text": "New chemical, lubricant and spare-part items are named, checked for duplicates and coded automatically, approved by master data, then created and released in D365."}, {"img": "screenshots/sp-form.jpg", "label": "Request form", "text": "Add parts by hand, from OEM quotation PDFs or from Excel. The grid names, codes and checks every line for duplicates before it is submitted."}, {"img": "screenshots/sp-approval.jpg", "label": "Approval", "text": "Master-data review line by line: approve, reject with a comment or approve all, with the tracker from submitted to created in D365."}, {"img": "screenshots/sp-cp.jpg", "label": "Control panel", "text": "D365 creation settings: once a line is approved, Power Automate creates and releases the product in D365 with its item group, storage dimension and category."}]},
+      {"title": "New Finished Good Management", "group": "erp", "text": "G0–G6 initiative management: one record per initiative from intake to post-launch review. Departments complete their sections and the gate authority records each decision.", "tags": ["SPFx", "Power Automate", "D365 F&O", "Copilot"], "shots": [{"img": "screenshots/dg-02-fg-management.jpg", "label": "Home", "text": "G0–G6 initiative management: one record per initiative from intake to post-launch review. Departments complete their sections and the gate authority records each decision."}, {"img": "screenshots/fg-form.jpg", "label": "Initiative request", "text": "Form 1 of an initiative. Copilot drafts the brief from a one-line product description in English or Arabic."}, {"img": "screenshots/fg-approval.jpg", "label": "Department tasks", "text": "Each department's queue, sorted by urgency: returned items first, with SLA warnings on anything waiting too long."}, {"img": "screenshots/fg-cp.jpg", "label": "Approval matrix", "text": "Approval matrix and business rules: task, department, role, start condition, return route and SLA for every gate."}]},
+      {"title": "ERP Access Requests", "group": "erp", "text": "Request Dynamics 365 access by module and menu item. The manager approves, ERP security reviews, and the requester gets a signed approval PDF.", "tags": ["SharePoint", "Power Automate", "D365 security"], "shots": [{"img": "screenshots/dg-03-erp-access.jpg", "label": "Home", "text": "Request Dynamics 365 access by module and menu item. The manager approves, ERP security reviews, and the requester gets a signed approval PDF."}, {"img": "screenshots/erp-form.jpg", "label": "Request form", "text": "Pick the employee from the address book, the D365 modules and menu items they need, and their direct manager."}, {"img": "screenshots/erp-approval.jpg", "label": "Access provisioning", "text": "ERP security grants the access in D365 and records the user ID, security roles, legal entities and expiry date before the request closes."}, {"img": "screenshots/erp-cp.jpg", "label": "Approval cycle", "text": "Approval cycle editor: direct manager, module owners, ERP security review and provisioning, each with its own target days and colour."}]},
+      {"title": "Training Center", "group": "req", "text": "Training requests, a session calendar, attendance sign-off by managers and training materials. Used company-wide.", "tags": ["SharePoint", "Power Automate"], "shots": [{"img": "screenshots/dg-05-training.jpg", "label": "Home", "text": "Training requests, a session calendar, attendance sign-off by managers and training materials. Used company-wide."}, {"img": "screenshots/tr-form.jpg", "label": "Request form", "text": "Request a live training: title, department, category, learning objectives, level, delivery mode and number of participants."}, {"img": "screenshots/tr-approval.jpg", "label": "Sign-off", "text": "Attendance sign-off: participants confirm their deliverables, managers are asked once 80% have answered, and the sheet prints or downloads as a PDF."}, {"img": "screenshots/tr-cp.jpg", "label": "Workflow", "text": "Workflow built from stages (approval or task, by group), with conditional stages and auto-approve rules."}]},
+      {"title": "Travel Request", "group": "req", "text": "Trips with route, dates, cost and per diem, approved in stages with e-mail notifications at each step.", "tags": ["SharePoint", "Power Automate"], "shots": [{"img": "screenshots/dg-06-travel.jpg", "label": "Home", "text": "Trips with route, dates, cost and per diem, approved in stages with e-mail notifications at each step."}, {"img": "screenshots/tv-form.jpg", "label": "Request form", "text": "Traveler from the address book, department, legal entity and trip details, saved as a draft or submitted."}, {"img": "screenshots/tv-approval.jpg", "label": "Approval", "text": "Approve, return for changes or reject at each level, with every level's status shown above the traveler's details."}, {"img": "screenshots/tv-cp.jpg", "label": "Approval levels", "text": "Approval levels with named approvers and an optional cost threshold, so higher levels are only asked when the trip cost needs it."}]},
+      {"title": "Employee Onboarding", "group": "ppl", "text": "Staged onboarding from employee details to systems and licenses, with a lookup that shows each person's trainings, sign-offs and access requests.", "tags": ["SharePoint", "Power Automate"], "shots": [{"img": "screenshots/dg-07-onboarding.jpg", "label": "Home", "text": "Staged onboarding from employee details to systems and licenses, with a lookup that shows each person's trainings, sign-offs and access requests."}, {"img": "screenshots/onb-form.jpg", "label": "Employee information", "text": "Stage 1 of 3: employee details, picked from the address book or typed in for a new account."}, {"img": "screenshots/onb-detail.jpg", "label": "Onboarding record", "text": "Each onboarding moves from employee information to systems and licenses, then to an activity dashboard."}, {"img": "screenshots/onb-cp.jpg", "label": "Control panel", "text": "Design, stages and groups, drop-down lists, the systems and licenses catalogue, linked apps, e-mails and access."}]},
+      {"title": "Purchase Requests", "group": "fin", "text": "Purchase requests and orders routed from requester to manager, purchasing and finance, with the PDF of every finished stage.", "tags": ["SharePoint", "Power Automate"], "shots": [{"img": "screenshots/dg-12-purchase.jpg", "label": "Home", "text": "Purchase requests and orders routed from requester to manager, purchasing and finance, with the PDF of every finished stage."}, {"img": "screenshots/pur-form.jpg", "label": "Request form", "text": "Requester, manager and cost center come from the employee profile. Currency, budget and quotation rules apply on submit."}, {"img": "screenshots/pur-cp.jpg", "label": "Approval matrix", "text": "Approval matrix by legal entity, department and category, with quotation thresholds and budgets."}]},
+      {"title": "Cash & Custody Management", "group": "fin", "text": "Custody advances, petty cash claims and settlements, with finance disbursement, cost centers and a monthly report.", "tags": ["SharePoint", "Power Automate"], "shots": [{"img": "screenshots/dg-13-cash.jpg", "label": "Home", "text": "Custody advances, petty cash claims and settlements, with finance disbursement, cost centers and a monthly report."}, {"img": "screenshots/cash-form.jpg", "label": "Petty cash claim", "text": "Petty cash claims, kept separate from custody advances, with employee, request type, legal entity and payment method."}, {"img": "screenshots/cash-cp.jpg", "label": "Workflow & people", "text": "Review, manager and finance steps picked from the address book, plus custody limits, cost centers and D365 accounting."}]},
+      {"title": "IT Assets", "group": "fin", "text": "Asset register with tags and serial numbers, assignment and hand-over log, IT requests and warranty alerts.", "tags": ["SharePoint", "Power Automate"], "shots": [{"img": "screenshots/dg-14-it-assets.jpg", "label": "Home", "text": "Asset register with tags and serial numbers, assignment and hand-over log, IT requests and warranty alerts."}, {"img": "screenshots/it-form.jpg", "label": "Register asset", "text": "Register an asset with category, brand, model, serial number, tag and purchase details, then assign it to an employee."}, {"img": "screenshots/it-detail.jpg", "label": "Asset record", "text": "Asset record with transfer, return to IT, hand-over form and status changes."}, {"img": "screenshots/it-cp.jpg", "label": "Purchase workflow", "text": "IT purchase approval chain: direct manager, Group CIO and an optional finance level."}]},
+      {"title": "Change Requests", "group": "prj", "text": "Change requests from created to closed, with review, assignment, priority and full history, linked to their parent projects.", "tags": ["SharePoint", "Power Automate"], "shots": [{"img": "screenshots/dg-08-change-requests.jpg", "label": "Home", "text": "Change requests from created to closed, with review, assignment, priority and full history, linked to their parent projects."}, {"img": "screenshots/cr-form.jpg", "label": "Request form", "text": "Title, description, an optional link to a project charter and the requester's manager. Save it and submit later."}, {"img": "screenshots/cr-approval.jpg", "label": "Approval", "text": "Review with a comment, then approve, request changes, reject, withdraw or cancel, with the tracker from created to closed."}, {"img": "screenshots/cr-cp.jpg", "label": "Approval cycle", "text": "Approval levels by SharePoint group with target days. A request linked to a project follows that project's own cycle."}]},
+      {"title": "Project Charter", "group": "prj", "text": "Project requests with a charter, approval cycle, query board and linked change requests, ending in an approved charter PDF.", "tags": ["SharePoint", "Power Automate"], "shots": [{"img": "screenshots/dg-09-project-charter.jpg", "label": "Home", "text": "Project requests with a charter, approval cycle, query board and linked change requests, ending in an approved charter PDF."}, {"img": "screenshots/pc-form.jpg", "label": "New project", "text": "A charter in six guided steps with a quality score, and a smart draft that fills every section from the title and idea."}, {"img": "screenshots/pc-detail.jpg", "label": "Charter", "text": "Charter view with summary, business problem, objectives and project facts, plus the PDF report, change requests and query board."}, {"img": "screenshots/pc-cp.jpg", "label": "Control panel", "text": "Fields, access and approval cycle, AI assistant, documents, PDF design and e-mails. Security settings come from Security Center."}]},
+      {"title": "Project Change Management", "group": "prj", "text": "Running projects, deliverables and planning runs, with a shared list of what needs attention and who sees what.", "tags": ["SharePoint", "Power Automate"], "shots": [{"img": "screenshots/dg-10-project-change.jpg", "label": "Home", "text": "Running projects, deliverables and planning runs, with a shared list of what needs attention and who sees what."}, {"img": "screenshots/pm-running.jpg", "label": "Running projects", "text": "Running projects with charter details, open project and re-run planning actions."}, {"img": "screenshots/pm-access.jpg", "label": "Who sees what", "text": "Each user's level, departments, legal entities and the number of projects they can see."}, {"img": "screenshots/pm-cp.jpg", "label": "Access scopes", "text": "Who can view projects, app admins, the top management group and each manager's scope."}]},
+      {"title": "IT & ERP Projects Portfolio", "group": "prj", "text": "Portfolio dashboard for 50 projects: health, progress by department and module, owners and timeline, with Excel and PDF export.", "tags": ["SharePoint", "Dashboard"], "shots": [{"img": "screenshots/dg-11-projects-dashboard.jpg", "label": "Home", "text": "Portfolio dashboard for 50 projects: health, progress by department and module, owners and timeline, with Excel and PDF export."}, {"img": "screenshots/pd-list.jpg", "label": "Projects", "text": "All 50 projects with status, owner, department or module and health, filterable and searchable."}, {"img": "screenshots/pd-cp.jpg", "label": "Control panel", "text": "Show, hide, rename, resize and reorder every widget on the overview, with a live preview."}]},
+      {"title": "Workstream Center", "group": "prj", "text": "Workshops and meetings by workstream: each event lists its workstreams, owners and status, links to the project charter, and e-mails attendees the event PDF once confirmed.", "tags": ["SharePoint", "Power Automate"], "shots": [{"img": "screenshots/dg-18-workstream.jpg", "label": "Events", "text": "All events with type, date and workstreams, searchable, with Excel export."}, {"img": "screenshots/ws-form.jpg", "label": "New event", "text": "Title, type, date, location, attendees from the address book and outside guests."}, {"img": "screenshots/ws-detail.jpg", "label": "Event", "text": "Event details and its workstreams, each with owner, status and linked project charter."}, {"img": "screenshots/ws-cp.jpg", "label": "Control panel", "text": "Design, top buttons, events and lists, e-mails, PDF design, connected apps and access."}]},
+      {"title": "Employee Profiles", "group": "ppl", "text": "Company directory with job titles and document expiry alerts, linked to travel, timesheets and change requests.", "tags": ["SharePoint", "Microsoft Lists"], "shots": [{"img": "screenshots/dg-15-employee-profiles.jpg", "label": "Home", "text": "Company directory with job titles and document expiry alerts, linked to travel, timesheets and change requests."}, {"img": "screenshots/ep-form.jpg", "label": "New profile", "text": "Confidential HR form, filled from Microsoft 365 or from the onboarding record."}, {"img": "screenshots/ep-alerts.jpg", "label": "Expiry alerts", "text": "Documents that have expired or expire within 60 days, with a button to e-mail the list."}, {"img": "screenshots/ep-cp.jpg", "label": "Fields", "text": "Profile sections and fields: type, drop-down options, confidential, expiry alert, required and shown."}]},
+      {"title": "Organization Structure", "group": "ppl", "text": "Org chart built from each profile's direct manager. Drag cards to reshape it and export it to PDF.", "tags": ["SharePoint", "SPFx"], "shots": [{"img": "screenshots/dg-16-org-structure.jpg", "label": "Home", "text": "Org chart built from each profile's direct manager. Drag cards to reshape it and export it to PDF."}, {"img": "screenshots/org-form.jpg", "label": "Assign employee", "text": "Place an employee or a vacant position: title, organization unit, reports to and legal entity."}, {"img": "screenshots/org-cp.jpg", "label": "Control panel", "text": "Card style and colour, opening view, levels, chart height and what each card shows."}]},
+      {"title": "Team Timesheet", "group": "ppl", "text": "Monthly or weekly timesheet linked to change requests, with approvals, team views and performance evaluation.", "tags": ["SharePoint", "Power Automate"], "shots": [{"img": "screenshots/dg-17-timesheet.jpg", "label": "Home", "text": "Monthly or weekly timesheet linked to change requests, with approvals, team views and performance evaluation."}, {"img": "screenshots/ts-team.jpg", "label": "Team timesheets", "text": "Manager view of the month: hours against expected, status, submitted date and review actions, with reminders and Excel or PDF export."}, {"img": "screenshots/ts-dash.jpg", "label": "Team dashboard", "text": "Hours by work type, by month, by change request and by person."}, {"img": "screenshots/ts-cp.jpg", "label": "Control panel", "text": "Welcome banner, line colours, period rules, work types, linked apps, approvals, performance evaluation and e-mails."}]},
+      {"title": "Management Reports", "group": "adm", "text": "Every hub request in one place, read live from each app: raised, open, overdue and completed by app and by department, with a monthly PDF pack.", "tags": ["SharePoint", "Reporting"], "shots": [{"img": "screenshots/dg-04-reports.jpg", "label": "Home", "text": "Every hub request in one place, read live from each app: raised, open, overdue and completed by app and by department, with a monthly PDF pack."}, {"img": "screenshots/rp-cp.jpg", "label": "Control panel", "text": "Overdue threshold, home link, default language, which apps feed the report, and a health check of every app's list."}]},
+      {"title": "Security Center", "group": "adm", "text": "Admin console behind its own user name and password, locked after 15 minutes without activity: roles and people for all 26 apps, an access matrix, each app's security and approval cycle, and a full activity log.", "tags": ["SharePoint", "SPFx", "Security"], "shots": [{"img": "screenshots/sec-roles.jpg", "label": "Apps & roles", "text": "Every app with its roles (one SharePoint group per role) and how many people hold each: 26 apps and 43 roles in one place."}, {"img": "screenshots/sec-workflow.jpg", "label": "App security & workflow", "text": "Per-app access and approval cycle: admins, managers and view-only groups. Apps such as Project Requests read these settings and show them read-only."}, {"img": "screenshots/sec-matrix.jpg", "label": "Access matrix", "text": "People against every role of every app. One click gives or removes a role, with Excel export."}, {"img": "screenshots/sec-people.jpg", "label": "People", "text": "Look up one person to see or change what they can do in every app, or copy access from a colleague."}, {"img": "screenshots/sec-access.jpg", "label": "Who can open this", "text": "Only site owners and named people can open Security Center, and its settings and log lists can be locked in SharePoint."}, {"img": "screenshots/sec-log.jpg", "label": "Activity log", "text": "Every access change: when, what, which app and group, for whom and by whom."}, {"img": "screenshots/sec-cp.jpg", "label": "Control panel", "text": "App registry with each app's roles and lists, control panel access, sign-in and users, delegation and design."}]}
+    ]
+  },
+
   projectFilters: [
     { id: "all", label: "All" },
     { id: "pp",  label: "Power Platform" },
-    { id: "sp",  label: "SharePoint & SPFx" },
-    { id: "erp", label: "D365 / ERP" },
     { id: "web", label: "Airtable, Web & Python" },
     { id: "mfg", label: "Manufacturing" }
   ],
 
   // status: "Live" | "In development" | "Delivered"
   projects: [
-    { title: "ERP Hub — Delivery Excellence Portal", org: "Alesayi Holding", status: "Live", cats: ["sp", "pp", "erp"],
-      description: "A SharePoint portal that brings twelve live business apps under one roof — training, change requests, ERP access, onboarding, travel, employee profiles, org structure, petty cash, spare parts, IT assets, FG creation and an ERP projects dashboard — with shared navigation, Power Automate approvals and a final approval document per request.",
-      tags: ["SharePoint Online", "SPFx", "Power Automate", "Microsoft Lists"] },
-    { title: "D365 F&O Access Request System", org: "Alesayi Holding", status: "Live", cats: ["pp", "erp"],
-      description: "Canvas app that replaces the paper ERP access form. Requesters pick module, function and menu item from a 225-item catalog across 27 D365 modules; requests move through manager and ERP review, can be returned and resubmitted, and end in a downloadable approval PDF. Backend migrated from Dataverse to Microsoft Lists.",
-      tags: ["Power Apps", "Power Fx", "Power Automate", "Microsoft Lists", "D365 F&O"] },
-    { title: "Spare Parts Auto Item Creation", org: "Alesayi Holding", status: "Live", cats: ["pp", "erp"],
-      description: "Request-to-ERP flow for spare parts: searchable lookup of 967 vendors, 38 destinations, auto-built descriptions and item codes, bulk Excel import, and a reviewer screen with per-line editing. Approved items are created and released in D365 F&O by Power Automate.",
-      tags: ["Power Apps", "Power Automate", "Office Scripts", "D365 F&O"] },
-    { title: "New FG Product Creation (D365)", org: "Alesayi Holding", status: "Live", cats: ["erp", "web", "sp"],
-      description: "Cross-department finished-good creation with forms that mirror D365 Products and Released products field for field. Power Automate reads the last item in the series and issues the next 12-digit FG number, so nobody picks codes by hand. Packaged as an SPFx app for the ERP Hub.",
-      tags: ["Airtable", "Power Automate", "SPFx", "D365 F&O"] },
+    { title: "Artwork Management System", org: "YES PAC Packaging Solutions", status: "Live", cats: ["web", "mfg"],
+      app: "Artwork Management System · Airtable",
+      description: "Airtable system that runs in-mold label artwork approval between YES PAC, its customers and its label printers: supplier soft-cromalin proofs, customer checklists, approval or rejection, modifications and a versioned artwork library.",
+      stats: [
+        { value: "1,810", label: "approval requests since Jul 2023" },
+        { value: "4,450", label: "artworks in the library" },
+        { value: "8", label: "label printers" }
+      ],
+      points: [
+        "Request screens for each step: soft-cromalin proof, approval request, modification and client checklist",
+        "Tracks every modification and every difference found against the original, with handling time per request",
+        "Annual operations dashboard: requests, approvals vs rejections, modifications and handling time, year over year",
+        "Its own interface for the label printer, plus sales orders linked to SAP label codes"
+      ],
+      shots: [
+        { title: "Annual operations dashboard", img: "screenshots/pr-artwork-1.jpg", text: "Requests, approvals vs rejections and modifications per year, with filters by status, supplier and customer." },
+        { title: "Artwork request", img: "screenshots/pr-artwork-2.jpg", text: "One request with proof attachments, label codes, customer, supplier, status and timing. Customer data and artwork blurred." }
+      ],
+      tags: ["Airtable", "Interfaces", "Dashboards", "SAP codes", "IML labels"] },
+    { title: "Maintenance Request Management System", org: "YES PAC Packaging Solutions", status: "Live", cats: ["web", "mfg"],
+      app: "نظام ادارة طلبات الاصلاح",
+      description: "Arabic-first Airtable system for plant maintenance. Production raises a request against a machine, it is routed to the responsible team, re-routed with a reason when needed, completed by maintenance and closed by the requester.",
+      stats: [
+        { value: "228", label: "requests logged" },
+        { value: "11", label: "department pages" },
+        { value: "12", label: "request types" }
+      ],
+      points: [
+        "A page for each team: production, quality, R&D, electrical, injection machines, mold fitting, preventive and mechanical maintenance, utilities, transit and procurement",
+        "Routing and time logs charge repair time to maintenance, close-out time to the requesting team and spare-parts waiting time to procurement",
+        "Dashboard by status, shift, department and request type, plus overdue requests and repeat failures",
+        "Shares its base with a Trial Management interface used by R&D, procurement, warehouse, planning, operations and quality"
+      ],
+      shots: [
+        { title: "Maintenance dashboard", img: "screenshots/pr-maint-1.jpg", text: "Total requests, requests by status and by shift, then by responsible and requesting department." },
+        { title: "Department request list", img: "screenshots/pr-maint-2.jpg", text: "Production's open requests grouped by day and request number, with machine, request type, equipment, hall and responsible team. Descriptions and machine numbers blurred." }
+      ],
+      tags: ["Airtable", "Interfaces", "Arabic UI", "Dashboards", "Maintenance"] },
     { title: "STREAM NPD Stage-Gate Platform", org: "Alesayi Holding — R&D", status: "Live", cats: ["pp", "web"],
       description: "R&D project management from new project brief to launch: CPS task schedules by project type (innovation, renovation, sourcing, regulatory and more) and gate approvals through Power Automate. First built in Power Apps on SharePoint, then rebuilt on Airtable Interfaces; shipped with an SOP, work instruction and user guide.",
       tags: ["Airtable", "Power Automate", "Power Apps", "Stage-gate"] },
@@ -534,13 +704,6 @@ const PROFILE = {
 
   more: [
     { title: "Co-packing SKU Management (in development)", text: "SPFx web part built from the co-packing ERP interface requirements, with forms aligned to D365 F&O.", tags: ["SPFx", "D365 F&O"] },
-    { title: "Training Center & Sign-off", text: "Company-wide training requests, with direct managers confirming attendance.", tags: ["SharePoint", "Power Automate"] },
-    { title: "Change Request Center", text: "Change requests from creation through review, assignment and closure, with full history.", tags: ["SharePoint", "Power Automate"] },
-    { title: "Employee Onboarding", text: "Staged onboarding linked to each employee's training, sign-off and ERP access records.", tags: ["SharePoint", "Power Automate"] },
-    { title: "Travel Request", text: "Cost, per diem and documents, with three-level manager approval by email.", tags: ["SharePoint", "Power Automate"] },
-    { title: "Petty Cash", text: "Multi-currency (USD, EGP, SAR) expense lines with several invoices per request.", tags: ["SharePoint", "Power Automate"] },
-    { title: "IT Assets & Purchase Requests", text: "Asset register and assignment, plus purchases routed requester → manager → Group CIO.", tags: ["SharePoint", "Power Automate"] },
-    { title: "Organization Structure & Profiles", text: "Org units, titles and employee profiles linked across travel, onboarding and timesheets.", tags: ["SharePoint", "Power Automate"] },
     { title: "Excel import & D365 creation flows", text: "Flows that parse uploaded Excel files, wait for approval and chain D365 create and release steps.", tags: ["Power Automate", "D365 F&O"] },
     { title: "IML film & PP resin benchmarks", text: "Cross-supplier comparison of 18 IML films and PP grades for thin-wall molding.", tags: ["Excel", "Materials"] },
     { title: "AI agent skills toolkit", text: "Reusable AI skills for Power Apps YAML, Power Automate node JSON and Visio process flows.", tags: ["AI", "Power Platform"] },
@@ -595,6 +758,8 @@ const ICONS = {
   cap: '<path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/>',
   globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
   menu: '<path d="M4 7h16M4 12h16M4 17h16"/>',
+  zoom: '<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4M11 8v6M8 11h6"/>',
+  shield: '<path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
   close: '<path d="M6 6l12 12M18 6 6 18"/>'
 };
 const icon = (n) => `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[n] || ""}</svg>`;
@@ -615,6 +780,7 @@ function socialLinks(c) {
 function render() {
   const P = PROFILE;
   document.querySelectorAll("[data-bind]").forEach(el => { if (P[el.dataset.bind]) el.textContent = P[el.dataset.bind]; });
+  $("[data-bind=dgIntro]").textContent = P.digitalGate.intro;
   document.title = `${P.name} — Senior Power Platform & SharePoint Developer`;
 
   const initials = P.name.split(/\s+/).map(w => w[0]).slice(0, 2).join("").toUpperCase();
@@ -658,13 +824,39 @@ function render() {
 
   $("#filters").innerHTML = P.projectFilters.map((f, i) =>
     `<button class="filter" type="button" data-filter="${esc(f.id)}" aria-pressed="${i === 0}">${esc(f.label)}</button>`).join("");
-  $("#projectGrid").innerHTML = P.projects.map(p => `
-    <article class="card project reveal" data-cats="${esc(p.cats.join(" "))}">
-      <div class="project-top"><span class="status ${statusClass(p.status)}">${esc(p.status)}</span><span class="project-org">${esc(p.org)}</span></div>
-      <h3>${esc(p.title)}</h3>
-      <p>${esc(p.description)}</p>
-      ${tags(p.tags)}
+  $("#projectGrid").innerHTML = P.projects.map((p, pi) => `
+    <article class="card project reveal${p.shots ? " feature" : ""}" data-cats="${esc(p.cats.join(" "))}">
+      ${p.shots ? `<div class="pf-shots">
+        <button class="browser" type="button" data-proj="${pi}" data-pshot="0" aria-label="Enlarge ${esc(p.title)} screenshot"><div class="browser-bar"><i></i><i></i><i></i><span><bdi>${esc(p.app || p.title)}</bdi></span></div><img src="${esc(p.shots[0].img)}" alt="${esc(p.shots[0].title)}" loading="lazy" decoding="async"></button>
+        ${p.shots.length > 1 ? `<div class="pf-thumbs">${p.shots.map((s, si) => `<button class="pf-thumb" type="button" data-proj="${pi}" data-pshot="${si}" aria-label="Enlarge ${esc(s.title)} screenshot"><img src="${esc(s.img)}" alt="" loading="lazy" decoding="async"><span>${esc(s.title)}</span></button>`).join("")}</div>` : ""}
+      </div>` : ""}
+      <div class="pf-body">
+        <div class="project-top"><span class="status ${statusClass(p.status)}">${esc(p.status)}</span><span class="project-org">${esc(p.org)}</span></div>
+        <h3>${esc(p.title)}</h3>
+        <p>${esc(p.description)}</p>
+        ${p.stats ? `<div class="dg-stats">${p.stats.map(x => `<div class="dg-stat"><b class="grad-text">${esc(x.value)}</b><span>${esc(x.label)}</span></div>`).join("")}</div>` : ""}
+        ${p.points ? `<ul class="ticks">${p.points.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+        ${tags(p.tags)}
+      </div>
     </article>`).join("");
+  const G = P.digitalGate;
+  const gName = (id) => (G.groups.find(g => g.id === id) || {}).label || "";
+  $("#dgHero").innerHTML = `<div class="browser-bar"><i></i><i></i><i></i><span>Alesayi IT Digital Gate · ERP Support Center</span></div><img src="${esc(G.hero.shots[0].img)}" alt="${esc(G.hero.shots[0].text)}" loading="lazy" decoding="async">`;
+  const chips = (k, list) => `<div class="dg-screens">${list.map((s, si) => `<button class="dg-chip" type="button" data-app="${k}" data-s="${si}">${esc(s.label)}</button>`).join("")}</div>`;
+  $("#dgInfo").innerHTML = `<h3>${esc(G.headline)}</h3><p>${esc(G.text)}</p>
+    <div class="dg-stats">${G.stats.map(s => `<div class="dg-stat"><b class="grad-text">${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("")}</div>
+    <ul class="ticks">${G.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
+    <p class="dg-hub-label">Hub screens</p>${chips("hub", G.hero.shots)}${tags(G.tags)}`;
+  $("#dgFilters").innerHTML = G.groups.map((g, i) =>
+    `<button class="filter" type="button" data-dg="${esc(g.id)}" aria-pressed="${i === 0}">${esc(g.label)}</button>`).join("");
+  $("#dgGrid").innerHTML = G.apps.map((a, i) => `
+    <article class="card dg-card reveal" data-group="${esc(a.group)}">
+      <button class="dg-thumb" type="button" data-app="${i}" data-s="0" aria-label="Open ${esc(a.title)} screens"><img src="${esc(a.shots[0].img)}" alt="${esc(a.title)} screenshot" loading="lazy" decoding="async"><span class="dg-count">${a.shots.length} ${a.shots.length > 1 ? "screens" : "screen"}</span><span class="dg-zoom">${icon("zoom")}</span></button>
+      <div class="dg-body"><span class="dg-group">${esc(gName(a.group))}</span><h3>${esc(a.title)}</h3><p>${esc(a.text)}</p>${a.shots.length > 1 ? chips(i, a.shots) : ""}${tags(a.tags)}</div>
+    </article>`).join("");
+  $("#dgNote").innerHTML = icon("shield") + `<span>${esc(G.note)}</span>`;
+  $("#lbClose").innerHTML = icon("close"); $("#lbPrev").innerHTML = icon("arrow"); $("#lbNext").innerHTML = icon("arrow");
+
   $("#moreGrid").innerHTML = P.more.map(m => `
     <div class="card more-item reveal"><h4>${esc(m.title)}</h4><p>${esc(m.text)}</p>${tags(m.tags)}</div>`).join("");
 
@@ -778,6 +970,48 @@ function wire() {
       }
     });
   }));
+
+  // Digital Gate filter + shared screenshot viewer
+  const G = PROFILE.digitalGate;
+  const dgBtns = [...document.querySelectorAll("[data-dg]")];
+  dgBtns.forEach(b => b.addEventListener("click", () => {
+    dgBtns.forEach(x => x.setAttribute("aria-pressed", x === b));
+    let k = 0;
+    document.querySelectorAll(".dg-card").forEach(card => {
+      const show = b.dataset.dg === "all" || card.dataset.group === b.dataset.dg;
+      card.classList.toggle("is-hidden", !show);
+      if (show) {
+        card.classList.add("in", "done");
+        card.classList.remove("pop"); void card.offsetWidth;
+        card.style.animationDelay = (k++ * 60) + "ms";
+        card.classList.add("pop");
+      }
+    });
+  }));
+  const lb = $("#lb"), lbImg = $("#lbImg");
+  let set = [], cur = 0, lastFocus = null;
+  const showShot = (i) => {
+    cur = i; const s = set[i];
+    lbImg.src = s.img; lbImg.alt = s.title + " screenshot";
+    $("#lbCap").innerHTML = `<b>${esc(s.title)}</b>${esc(s.text || "")}`;
+    $("#lbCount").textContent = set.length > 1 ? (i + 1) + " / " + set.length : "";
+    $("#lbPrev").hidden = $("#lbNext").hidden = set.length < 2;
+  };
+  const openLb = (list, i) => { set = list; lastFocus = document.activeElement; lb.hidden = false; lb.classList.add("open"); document.body.style.overflow = "hidden"; showShot(Math.max(0, i)); $("#lbClose").focus(); };
+  const closeLb = () => { lb.classList.remove("open"); lb.hidden = true; document.body.style.overflow = ""; if (lastFocus) lastFocus.focus(); };
+  const step = (d) => showShot((cur + d + set.length) % set.length);
+  const appSet = (k) => { const a = k === "hub" ? G.hero : G.apps[+k]; return a.shots.map(s => ({ title: a.title + " · " + s.label, img: s.img, text: s.text })); };
+  $("#dgHero").addEventListener("click", () => openLb(appSet("hub"), 0));
+  document.querySelectorAll("button[data-app]").forEach(b => b.addEventListener("click", () => openLb(appSet(b.dataset.app), +b.dataset.s)));
+  document.querySelectorAll("[data-pshot]").forEach(b => b.addEventListener("click", () => openLb(PROFILE.projects[+b.dataset.proj].shots, +b.dataset.pshot)));
+  $("#lbClose").addEventListener("click", closeLb);
+  $("#lbPrev").addEventListener("click", () => step(-1));
+  $("#lbNext").addEventListener("click", () => step(1));
+  lb.addEventListener("click", e => { if (e.target === lb) closeLb(); });
+  document.addEventListener("keydown", e => {
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLb(); else if (e.key === "ArrowRight" && set.length > 1) step(1); else if (e.key === "ArrowLeft" && set.length > 1) step(-1);
+  });
 
   // Copy email
   const copy = $("#copyEmail");
