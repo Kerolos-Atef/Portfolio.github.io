@@ -155,6 +155,9 @@ h2{font-family:var(--display);font-size:clamp(28px,3.6vw,40px);line-height:1.15;
 .tl-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
 .tl-head h3{font-family:var(--display);font-size:20px;font-weight:600;letter-spacing:-.01em}
 .tl-org{color:var(--a1);font-weight:500;margin-top:2px}
+.tl-id{display:flex;align-items:center;gap:14px}
+.tl-logo{width:52px;height:52px;border-radius:12px;object-fit:contain;background:#fff;border:1px solid var(--border);flex:none}
+.learn-logo{width:40px;height:40px;border-radius:10px;object-fit:contain;background:#fff;border:1px solid var(--border);flex:none;margin-right:12px}
 .tl-meta{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
 .tl-loc{display:flex;align-items:center;gap:6px;color:var(--dim);font-size:13px}
 .tl-loc .ic{width:14px;height:14px}
@@ -545,6 +548,7 @@ const PROFILE = {
   experience: [
     { role: "Power Platform Developer",
       org: "Alesayi Holding — Al Esayi Beverages",
+      logo: "logo-alesayi.jpg",
       period: "Sep 2025 — Present",
       location: "",
       summary: "Design, build and run the business applications behind ERP support, HR and operations requests.",
@@ -559,6 +563,7 @@ const PROFILE = {
       tags: ["Power Apps", "Power Automate", "SharePoint", "SPFx", "D365 F&O", "Airtable"] },
     { role: "R&D Section Head · Senior R&D Engineer",
       org: "YES PAC Packaging Solutions",
+      logo: "logo-yespac.jpg",
       period: "Jan 2023 — Sep 2025",
       location: "",
       summary: "Headed R&D and the quality lab for thin-wall, injection-molded and in-mold-labeled food packaging.",
@@ -573,25 +578,14 @@ const PROFILE = {
       tags: ["Injection molding", "IML", "SAP MM", "SAP QM", "Trials", "Airtable"] },
     { role: "Quality and Food Safety Specialist",
       org: "Mondelēz International",
+      logo: "logo-mondelez.jpg",
       period: "Apr 2022 — Dec 2022",
       location: "",
       summary: "Full-time role in quality assurance and food safety at a Mondelēz food manufacturing site.",
       bullets: [
         "Worked in quality assurance and food safety on site, including standard operating procedures (SOPs)."
       ],
-      tags: ["Quality Assurance", "Food Safety", "GMP", "SOPs"] },
-    { role: "Freelance Developer & L&D Consultant",
-      org: "Independent · Skillup MENA",
-      period: "",
-      location: "",
-      summary: "Power Platform, SharePoint, Airtable and web projects, plus learning & development work for MENA clients.",
-      bullets: [
-        "Built tools for injection-molding and IML operations: a Power Apps trial management system and an SAP-fed KPI tracker covering five plants.",
-        "Developing a bilingual Arabic/English recruitment website on WordPress for Jeddah Gate Agency, with a custom theme and core plugin that make it reusable as a template.",
-        "Built a prepress inspection application in Python (PyQt5, OpenCV) with overprint preview and secure sign-in, now also running as a web app.",
-        "Under Skillup MENA: instructional design, training proposals and branded learning materials, including a government health-sector training programme in Saudi Arabia."
-      ],
-      tags: ["Power Apps", "Airtable", "WordPress", "Python", "Instructional design"] }
+      tags: ["Quality Assurance", "Food Safety", "GMP", "SOPs"] }
   ],
 
   // Digital Gate gallery. Screenshots live in the screenshots/ folder.
@@ -726,7 +720,9 @@ const PROFILE = {
   ],
   // Add your degree here, e.g.
   // { degree: "B.Sc. in …", school: "…", period: "20XX — 20XX" }
-  education: [],
+  education: [
+    { degree: "B.Sc. in Chemistry", school: "The American University in Cairo", period: "2018 — 2023", logo: "logo-auc.jpg" }
+  ],
   languages: [
     { name: "Arabic", level: "Native" },
     { name: "English", level: "Fluent" }
@@ -823,7 +819,7 @@ function render() {
       <span class="tl-dot" aria-hidden="true"></span>
       <div class="card tl-card">
         <div class="tl-head">
-          <div><h3>${esc(x.role)}</h3><p class="tl-org">${esc(x.org)}</p></div>
+          <div class="tl-id">${x.logo ? `<img class="tl-logo" src="${esc(x.logo)}" alt="${esc(x.org)} logo" loading="lazy">` : ""}<div><h3>${esc(x.role)}</h3><p class="tl-org">${esc(x.org)}</p></div></div>
           <div class="tl-meta">${x.period ? `<span class="pill">${esc(x.period)}</span>` : ""}${x.location ? `<span class="tl-loc">${icon("pin")}${esc(x.location)}</span>` : ""}</div>
         </div>
         ${x.summary ? `<p class="tl-sum">${esc(x.summary)}</p>` : ""}
@@ -881,7 +877,7 @@ function render() {
     <div class="card learn-card reveal">
       <h3><span class="skill-icon">${icon("cap")}</span>Education</h3>
       <ul class="learn-list">${P.education.map(e =>
-        `<li><div><b>${esc(e.degree)}</b><small>${esc(e.school)}</small></div>${e.period ? `<span class="pill">${esc(e.period)}</span>` : ""}</li>`).join("")}</ul>
+        `<li><div style="display:flex;align-items:center">${e.logo ? `<img class="learn-logo" src="${esc(e.logo)}" alt="${esc(e.school)} logo" loading="lazy">` : ""}<div><b>${esc(e.degree)}</b><small>${esc(e.school)}</small></div></div>${e.period ? `<span class="pill">${esc(e.period)}</span>` : ""}</li>`).join("")}</ul>
     </div>`);
   learnCards.push(`
     <div class="card learn-card reveal">
