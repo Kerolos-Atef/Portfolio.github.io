@@ -181,6 +181,8 @@ h2{font-family:var(--display);font-size:clamp(28px,3.6vw,40px);line-height:1.15;
 .tl-early-item .ticks{margin:12px 0 0}
 .tl-early-item .tl-head h3{font-size:17px}
 .tl-logo{width:52px;height:52px;border-radius:12px;object-fit:contain;background:#fff;border:1px solid var(--border);flex:none}
+.learn-logos{display:flex;flex-direction:column;gap:6px;margin-right:12px;flex:none}
+.learn-logos .learn-logo{margin-right:0;width:34px;height:34px}
 .learn-logo{width:40px;height:40px;border-radius:10px;object-fit:contain;background:#fff;border:1px solid var(--border);flex:none;margin-right:12px}
 .tl-meta{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
 .tl-loc{display:flex;align-items:center;gap:6px;color:var(--dim);font-size:13px}
@@ -1046,6 +1048,7 @@ const PROFILE = {
   ],
 
   certifications: [
+    { name: "Lean Green Belt Certified", issuer: "OPEx · Trained by Symbios Consulting Group", status: "Dec 2026", logos: ["logo-opex.jpg", "logo-symbios.jpg"] },
     { name: "PL-900 · Power Platform Fundamentals", issuer: "Microsoft", status: "Planned" },
     { name: "PL-200 · Power Platform Functional Consultant", issuer: "Microsoft", status: "Planned" }
   ],
@@ -1224,7 +1227,7 @@ function render() {
     <div class="card learn-card reveal">
       <h3><span class="skill-icon">${icon("award")}</span>Certifications</h3>
       <ul class="learn-list">${P.certifications.map(c =>
-        `<li><div><b>${esc(c.name)}</b><small>${esc(c.issuer)}</small></div><span class="pill">${esc(c.status)}</span></li>`).join("")}</ul>
+        `<li><div style="display:flex;align-items:center">${c.logos && c.logos.length ? `<span class="learn-logos">${c.logos.map(l => `<img class="learn-logo" src="${esc(l)}" alt="" loading="lazy">`).join("")}</span>` : ""}<div><b>${esc(c.name)}</b><small>${esc(c.issuer)}</small></div></div><span class="pill">${esc(c.status)}</span></li>`).join("")}</ul>
     </div>`);
   if (P.education.length) learnCards.push(`
     <div class="card learn-card reveal">
