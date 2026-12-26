@@ -158,6 +158,16 @@ h2{font-family:var(--display);font-size:clamp(28px,3.6vw,40px);line-height:1.15;
 .tl-id{display:flex;align-items:center;gap:14px;flex:1 1 0;min-width:0}
 .tl-head .tl-meta{flex:none}
 .tl-type{color:var(--dim);font-size:13px;margin-top:2px}
+.tl-roles{position:relative;margin-top:18px}
+.tl-role{position:relative;padding-left:30px;padding-bottom:22px}
+.tl-role:last-child{padding-bottom:0}
+.tl-role::before{content:"";position:absolute;left:5px;top:18px;bottom:-4px;width:2px;background:var(--border)}
+.tl-role:last-child::before{display:none}
+.tl-role-dot{position:absolute;left:0;top:6px;width:12px;height:12px;border-radius:50%;background:var(--dim)}
+.tl-role-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.tl-role-head h4{font-family:var(--display);font-size:18px;font-weight:600}
+.tl-role-head .pill{flex:none}
+.tl-role + .tl-role{padding-top:4px}
 .tl-sec{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:16px 0 -4px}
 .tl-logo-blank{display:grid;place-items:center;color:#0f766e;font-weight:700;font-size:22px}
 .tl-early summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px}
@@ -533,7 +543,7 @@ const PROFILE = {
 
   aboutTitle: "Bridging plant operations and enterprise systems",
   about: [
-    "I'm a Power Platform developer at Alesayi Holding, where I built and run a SharePoint-based ERP Hub of 19 business apps — from D365 access requests and spare-part creation to onboarding, hiring exceptions, travel and petty cash — all tied together with Power Automate approvals and notifications.",
+    "I'm a Senior SharePoint and Power Platform Developer at Alesayi Holding, where I built and run a SharePoint-based ERP Hub of 19 business apps — from D365 access requests and spare-part creation to onboarding, hiring exceptions, travel and petty cash — all tied together with Power Automate approvals and notifications.",
     "My path is a little different: I started as an R&D engineer in thin-wall injection molding and in-mold labeling for food packaging, working in SAP MM and QM. That experience shapes how I build — forms that match the ERP field for field, validation that catches master-data errors before they reach D365, and workflows that fit the people who use them."
   ],
 
@@ -561,7 +571,7 @@ const PROFILE = {
 
   experience: [
     {
-      "role": "Power Platform Developer",
+      "role": "Senior SharePoint and Power Platform Developer",
       "org": "Alesayiah Holding | العيسائية القابضة",
       "logo": "logo-alesayi.jpg",
       "type": "Full-time",
@@ -600,67 +610,90 @@ const PROFILE = {
       ]
     },
     {
-      "role": "R&D Section Head | Leading R&D Team and Laboratory",
       "org": "YES PAC Packaging solutions",
       "logo": "logo-yespac.jpg",
       "type": "Full-time",
-      "period": "Jan 2024 — Sep 2025",
+      "period": "Jan 2023 — Sep 2025",
+      "duration": "2 yrs 9 mos",
       "location": "On-site",
-      "summary": "Led the R&D function and Quality Laboratory, combining technical leadership, process improvement and plant-wide digital transformation. Directed team performance, departmental KPIs and annual budget planning and led digital systems for Maintenance, Production, R&D Trials, Artwork Approval & Archiving, and CAPEX Project & Asset Management on Airtable, Power Platform, SharePoint and AI-assisted automation.",
-      "sections": [
+      "roles": [
         {
-          "title": "Key contributions",
-          "bullets": [
-            "R&D, Quality & Team Leadership: Led the R&D and Quality Laboratory teams, set departmental KPIs, monitored performance and delivered monthly management reports. Prepared the annual R&D budget and controlled cost against approved targets.",
-            "Digital Transformation & Automation: Replaced paper and verbal requests with structured Airtable, SharePoint, Power Apps and Power Automate workflows used by Production, Maintenance, Quality, Procurement, Marketing and R&D.",
-            "AI Agent & SAP: Built an AI agent that creates SAP MM material masters for approved spare parts, consumables and masterbatch, with an approval queue.",
-            "R&D Strategy: Developed the R&D strategic vision, aligned with the EU PPWR.",
-            "Materials & Suppliers: Led trials and cross-supplier benchmarking of PP resins, additives and IML films for material selection and cost-effective sourcing.",
-            "Knowledge Management: Set up a central technical library for R&D and Quality."
+          "role": "R&D Section Head | Leading R&D Team and Laboratory",
+          "period": "Jan 2024 — Sep 2025",
+          "location": "",
+          "summary": "Led the R&D function and Quality Laboratory, combining technical leadership, process improvement and plant-wide digital transformation. Directed team performance, departmental KPIs and annual budget planning and led digital systems for Maintenance, Production, R&D Trials, Artwork Approval & Archiving, and CAPEX Project & Asset Management on Airtable, Power Platform, SharePoint and AI-assisted automation.",
+          "sections": [
+            {
+              "title": "Key contributions",
+              "bullets": [
+                "R&D, Quality & Team Leadership: Led the R&D and Quality Laboratory teams, set departmental KPIs, monitored performance and delivered monthly management reports. Prepared the annual R&D budget and controlled cost against approved targets.",
+                "Digital Transformation & Automation: Replaced paper and verbal requests with structured Airtable, SharePoint, Power Apps and Power Automate workflows used by Production, Maintenance, Quality, Procurement, Marketing and R&D.",
+                "AI Agent & SAP: Built an AI agent that creates SAP MM material masters for approved spare parts, consumables and masterbatch, with an approval queue.",
+                "R&D Strategy: Developed the R&D strategic vision, aligned with the EU PPWR.",
+                "Materials & Suppliers: Led trials and cross-supplier benchmarking of PP resins, additives and IML films for material selection and cost-effective sourcing.",
+                "Knowledge Management: Set up a central technical library for R&D and Quality."
+              ]
+            },
+            {
+              "title": "Key projects",
+              "bullets": [
+                "Maintenance Management System: 3 production halls, ~70 machines, ~1,000 requests a month.",
+                "Artwork Approval & Management: label review, approval and archiving with 8 print suppliers.",
+                "Trial Management System: used by 7 cross-functional teams.",
+                "AI-Powered SAP Material Creation: standardized creation with an approval queue.",
+                "CAPEX Project & Asset Management: end-to-end workflow for molds, machines and robots, from Sales capacity request and technical evaluation through procurement, supplier milestones, F0T/FAT and Quality acceptance, to receiving, handover and asset activation in SAP."
+              ]
+            }
+          ],
+          "tags": [
+            "Budget Management",
+            "Injection Molding",
+            "IML",
+            "Airtable",
+            "Power Platform",
+            "SAP MM"
           ]
         },
         {
-          "title": "Key projects",
-          "bullets": [
-            "Maintenance Management System: 3 production halls, ~70 machines, ~1,000 requests a month.",
-            "Artwork Approval & Management: label review, approval and archiving with 8 print suppliers.",
-            "Trial Management System: used by 7 cross-functional teams.",
-            "AI-Powered SAP Material Creation: standardized creation with an approval queue.",
-            "CAPEX Project & Asset Management: end-to-end workflow for molds, machines and robots, from Sales capacity request and technical evaluation through procurement, supplier milestones, F0T/FAT and Quality acceptance, to receiving, handover and asset activation in SAP."
+          "role": "Senior R&D Engineer",
+          "period": "Jan 2023 — Dec 2023",
+          "location": "6th of October, Cairo, Egypt",
+          "summary": "Worked on packaging development for thin-wall injection-molded and IML food packaging.",
+          "sections": [
+            {
+              "title": "Key responsibilities",
+              "bullets": [
+                "Owner of the Project Management System and the Artwork Management System (AMS).",
+                "Managed the entire product development lifecycle from ideation to launch.",
+                "Developed and maintained product specifications, project timelines, budgets and progress reports.",
+                "Led cost optimization and environmental sustainability projects.",
+                "Collaborated with stakeholders (Marketing, Procurement, Quality, FS, Production) to streamline the project life cycle.",
+                "Participated in the Supplier Quality Assurance Program to ensure food safety for the packaging material.",
+                "Coordinated with external laboratories for physical and microbiological analysis to ensure compliance with QFS standards.",
+                "Conducted a life cycle assessment (LCA) to evaluate the environmental impact of the packaging solutions from raw material extraction to disposal.",
+                "Provided regulatory insights in product development meetings to ensure compliance with regulations.",
+                "Prepared for and assisted in regulatory audits and inspections by certification agencies and customers.",
+                "Handled the registration of intellectual property rights (IPR).",
+                "Ensured the company's products adhere to local and international food packaging standards."
+              ]
+            },
+            {
+              "title": "Key contributions",
+              "bullets": [
+                "Innovation: Presented YES PAC to the InnoAward 2023 jury, contributing to sectoral and special awards and a place in the Industrial Innovation Award semi-finals.",
+                "Training: Completed InnoMag innovation management training on the ISO 56000 framework, and the WPO Packaging Technology Training."
+              ]
+            }
+          ],
+          "tags": [
+            "SAP MM",
+            "Product Development",
+            "Injection Molding",
+            "IML",
+            "LCA",
+            "Regulatory Compliance"
           ]
         }
-      ],
-      "tags": [
-        "Budget Management",
-        "Injection Molding",
-        "IML",
-        "Airtable",
-        "Power Platform",
-        "SAP MM"
-      ]
-    },
-    {
-      "role": "Senior R&D Engineer",
-      "org": "YES PAC Packaging solutions",
-      "logo": "logo-yespac.jpg",
-      "type": "Full-time",
-      "period": "Jan 2023 — Dec 2023",
-      "location": "6th of October, Cairo, Egypt",
-      "summary": "Worked on packaging development for thin-wall injection-molded and IML food packaging.",
-      "sections": [
-        {
-          "title": "Key contributions",
-          "bullets": [
-            "Innovation: Presented YES PAC to the InnoAward 2023 jury, contributing to sectoral and special awards and a place in the Industrial Innovation Award semi-finals.",
-            "Training: Completed InnoMag innovation management training on the ISO 56000 framework, and the WPO Packaging Technology Training."
-          ]
-        }
-      ],
-      "tags": [
-        "SAP MM",
-        "Data Analytics",
-        "Injection Molding",
-        "IML"
       ]
     },
     {
@@ -1073,13 +1106,23 @@ function render() {
           <div class="tl-meta">${x.period ? `<span class="pill">${esc(x.period)}</span>` : ""}</div>
         </div>`;
   const early = P.earlyExperience || [];
+  const expGroup = x => `<div class="tl-head">
+          <div class="tl-id">${x.logo ? `<img class="tl-logo" src="${esc(x.logo)}" alt="${esc(x.org)} logo" loading="lazy">` : ""}<div><h3><bdi>${esc(x.org)}</bdi></h3><p class="tl-type">${esc([x.type, x.duration].filter(Boolean).join(" · "))}</p>${x.location ? `<p class="tl-type">${esc(x.location)}</p>` : ""}</div></div>
+          <div class="tl-meta">${x.period ? `<span class="pill">${esc(x.period)}</span>` : ""}</div>
+        </div>
+        <div class="tl-roles">${x.roles.map(r => `<div class="tl-role">
+          <span class="tl-role-dot" aria-hidden="true"></span>
+          <div class="tl-role-head"><div><h4>${esc(r.role)}</h4>${r.location ? `<p class="tl-type">${esc(r.location)}</p>` : ""}</div>${r.period ? `<span class="pill">${esc(r.period)}</span>` : ""}</div>
+          ${expBody(r)}
+          ${tags(r.tags)}
+        </div>`).join("")}</div>`;
   $("#timeline").innerHTML = P.experience.map(x => `
     <article class="tl-item reveal">
       <span class="tl-dot" aria-hidden="true"></span>
       <div class="card tl-card">
-        ${expHead(x)}
+        ${x.roles ? expGroup(x) : `${expHead(x)}
         ${expBody(x)}
-        ${tags(x.tags)}
+        ${tags(x.tags)}`}
       </div>
     </article>`).join("") + (early.length ? `
     <article class="tl-item reveal">
