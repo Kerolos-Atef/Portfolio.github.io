@@ -697,17 +697,65 @@ const PROFILE = {
       ]
     },
     {
-      "role": "Quality and Food Safety Specialist",
       "org": "Mondelēz International",
       "logo": "logo-mondelez.jpg",
-      "type": "Full-time",
-      "period": "Apr 2022 — Dec 2022",
-      "location": "BTOR · On-site",
-      "summary": "Worked in quality assurance and food safety at a Mondelēz food manufacturing site, including standard operating procedures (SOPs).",
-      "sections": [],
-      "tags": [
-        "Quality Assurance",
-        "Good Manufacturing Practice (GMP)"
+      "type": "",
+      "duration": "",
+      "period": "Jan 2022 — Dec 2022",
+      "location": "",
+      "roles": [
+        {
+          "role": "Quality and Food Safety Specialist",
+          "type": "Full-time",
+          "period": "Apr 2022 — Dec 2022",
+          "location": "BTOR · On-site",
+          "summary": "Worked in quality assurance and food safety at a Mondelēz food manufacturing site (BTOR), on the Oreo lines, including standard operating procedures (SOPs).",
+          "sections": [
+            {
+              "title": "Key contributions",
+              "bullets": [
+                "Reviewed CTPs and CTQs process parameters across the Oreo lines.",
+                "Conducted a study on the newly implemented quality sampling plan.",
+                "Reviewed sanitation and food safety programs.",
+                "Conducted a gap assessment against NFSA requirements and ISO 9001 / FSSC 22000.",
+                "Reviewed the calibration SOP for analytical lab devices and the microbiological swabs sampling plan.",
+                "Conducted regulatory compliance for MDLZ International QPs against SOPs: document control, traceability, internal audit, complaint handling, hygienic zoning, food allergen, hold and release procedure, rework handling and storing WIs, CAPA procedures, and the nonconformities tracking system.",
+                "Performed quality checks on the Oreo lines: shell weight, shell thickness, shell moisture, cream weight, product defects, pack defects, and DC and OC defects.",
+                "Reviewed and updated the PEM plan and layout."
+              ]
+            }
+          ],
+          "tags": [
+            "Quality Assurance",
+            "Food Safety",
+            "GMP",
+            "FSSC 22000",
+            "ISO 9001",
+            "CAPA"
+          ]
+        },
+        {
+          "role": "Scientific and Regulatory Affairs (SARA) Intern",
+          "type": "Internship",
+          "period": "Jan 2022 — Feb 2022",
+          "location": "MENAP",
+          "summary": "",
+          "sections": [
+            {
+              "title": "Key contributions",
+              "bullets": [
+                "Reviewed translated EOS documents against Codex Alimentarius.",
+                "Participated in Mondelēz MENAP sustainability initiatives.",
+                "Developed an artwork library for all Mondelēz MENAP SKUs."
+              ]
+            }
+          ],
+          "tags": [
+            "Regulatory Affairs",
+            "Codex Alimentarius",
+            "Sustainability"
+          ]
+        }
       ]
     }
   ],
@@ -1112,7 +1160,7 @@ function render() {
         </div>
         <div class="tl-roles">${x.roles.map(r => `<div class="tl-role">
           <span class="tl-role-dot" aria-hidden="true"></span>
-          <div class="tl-role-head"><div><h4>${esc(r.role)}</h4>${r.location ? `<p class="tl-type">${esc(r.location)}</p>` : ""}</div>${r.period ? `<span class="pill">${esc(r.period)}</span>` : ""}</div>
+          <div class="tl-role-head"><div><h4>${esc(r.role)}</h4>${(r.type || r.location) ? `<p class="tl-type">${esc([r.type, r.location].filter(Boolean).join(" · "))}</p>` : ""}</div>${r.period ? `<span class="pill">${esc(r.period)}</span>` : ""}</div>
           ${expBody(r)}
           ${tags(r.tags)}
         </div>`).join("")}</div>`;
