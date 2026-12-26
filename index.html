@@ -155,7 +155,21 @@ h2{font-family:var(--display);font-size:clamp(28px,3.6vw,40px);line-height:1.15;
 .tl-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
 .tl-head h3{font-family:var(--display);font-size:20px;font-weight:600;letter-spacing:-.01em}
 .tl-org{color:var(--a1);font-weight:500;margin-top:2px}
-.tl-id{display:flex;align-items:center;gap:14px}
+.tl-id{display:flex;align-items:center;gap:14px;flex:1 1 0;min-width:0}
+.tl-head .tl-meta{flex:none}
+.tl-type{color:var(--dim);font-size:13px;margin-top:2px}
+.tl-sec{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin:16px 0 -4px}
+.tl-logo-blank{display:grid;place-items:center;color:#0f766e;font-weight:700;font-size:22px}
+.tl-early summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.tl-early summary::-webkit-details-marker{display:none}
+.tl-early summary b{display:block;font-family:var(--display);font-size:20px;font-weight:600}
+.tl-early summary small{color:var(--dim);font-size:14px}
+.tl-early-ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--border);font-size:20px;transition:transform .2s}
+.tl-early[open] .tl-early-ic{transform:rotate(45deg)}
+.tl-early-list{display:grid;gap:22px;margin-top:22px}
+.tl-early-item{padding-top:22px;border-top:1px solid var(--border)}
+.tl-early-item .ticks{margin:12px 0 0}
+.tl-early-item .tl-head h3{font-size:17px}
 .tl-logo{width:52px;height:52px;border-radius:12px;object-fit:contain;background:#fff;border:1px solid var(--border);flex:none}
 .learn-logo{width:40px;height:40px;border-radius:10px;object-fit:contain;background:#fff;border:1px solid var(--border);flex:none;margin-right:12px}
 .tl-meta{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
@@ -546,46 +560,282 @@ const PROFILE = {
   ],
 
   experience: [
-    { role: "Power Platform Developer",
-      org: "Alesayi Holding — Al Esayi Beverages",
-      logo: "logo-alesayi.jpg",
-      period: "Sep 2025 — Present",
-      location: "",
-      summary: "Design, build and run the business applications behind ERP support, HR and operations requests.",
-      bullets: [
-        "Built and run the ERP Hub (ERP Support Center) on SharePoint: 19 apps including Training Center, Change Request Center, ERP Access Request, Employee Onboarding, Hiring Exceptions, Travel Request, Petty Cash and IT Assets; the training workflow is used company-wide.",
-        "Developed the D365 F&O Access Request app in Power Apps with a 225-item menu catalog across 27 modules, multi-stage approvals and a downloadable approval PDF; migrated its backend from Dataverse to Microsoft Lists.",
-        "Automated spare-part and finished-good item creation: requests are validated in the app, approved, then created and released in D365 F&O by Power Automate.",
-        "Define D365 F&O security roles for access requests and keep app forms aligned field for field with D365 requirements.",
-        "Delivered the STREAM NPD stage-gate platform for R&D project management, with its SOP, work instruction and user guide.",
-        "Package and deploy SPFx web parts (.sppkg) and own the company's IT Digital Gate SharePoint site."
+    {
+      "role": "Power Platform Developer",
+      "org": "Alesayiah Holding | العيسائية القابضة",
+      "logo": "logo-alesayi.jpg",
+      "type": "Full-time",
+      "period": "Sep 2025 — Present",
+      "location": "",
+      "summary": "I build business apps and automated workflows for the group's ERP processes, working with the ERP team on Microsoft Dynamics 365 Finance & Operations. My focus is moving manual, approval-heavy processes into governed digital workflows on Power Platform and SharePoint.",
+      "sections": [
+        {
+          "title": "Key contributions",
+          "bullets": [
+            "ERP-connected automation: Built Power Automate flows that create and release products in D365 F&O after approval, with item numbers generated automatically instead of assigned by hand.",
+            "Access and security: Built the company-wide ERP access request system, covering 9 departments. I define the D365 security roles; the app routes multi-stage approvals and handles returned requests.",
+            "SharePoint business apps: Built the ERP Support Center, a SharePoint hub with 19 live apps, using Power Apps, Microsoft Lists, Power Automate and SPFx web parts (.sppkg).",
+            "Adoption: Wrote user guides and training material, and supported UAT and production rollout.",
+            "Took part in MES-ERP integration with AVEVA Select Gulf and Roima Intelligence."
+          ]
+        },
+        {
+          "title": "Key projects",
+          "bullets": [
+            "ERP Support Center: 19 live apps, including Training Center, Change Request Center, ERP Access Request, Employee Onboarding, Travel Request, Petty Cash, IT Assets and New FG Creation (D365). The training workflow is used company-wide.",
+            "ERP access request system: live company-wide across 9 departments.",
+            "Spare parts auto item creation: in production.",
+            "D365 F&O product creation and release flows: live.",
+            "STREAM NPD stage-gate platform: Airtable with Power Automate approvals, plus its user guide and training material."
+          ]
+        }
       ],
-      tags: ["Power Apps", "Power Automate", "SharePoint", "SPFx", "D365 F&O", "Airtable"] },
-    { role: "R&D Section Head · Senior R&D Engineer",
-      org: "YES PAC Packaging Solutions",
-      logo: "logo-yespac.jpg",
-      period: "Jan 2023 — Sep 2025",
-      location: "",
-      summary: "Headed R&D and the quality lab for thin-wall, injection-molded and in-mold-labeled food packaging.",
-      bullets: [
-        "As R&D Section Head (Jan 2024 — Sep 2025), led the R&D team and the quality lab, prepared the R&D budget and controlled spend, and reported team KPIs monthly.",
-        "Product and process development for thin-wall injection molding and in-mold labeling (IML) for food packaging.",
-        "Planned and ran mold, material and label trials, and evaluated suppliers' films and resins.",
-        "Built the Artwork Management System on Airtable for label artwork approval with customers and label printers; in use since July 2023 with 1,800+ approval requests.",
-        "Worked in SAP QM and MM for quality and materials management.",
-        "Senior R&D Engineer (Jan — Dec 2023) before taking over the section."
+      "tags": [
+        "Power Apps",
+        "Power Automate",
+        "SharePoint",
+        "SPFx",
+        "D365 F&O",
+        "Microsoft Lists"
+      ]
+    },
+    {
+      "role": "R&D Section Head | Leading R&D Team and Laboratory",
+      "org": "YES PAC Packaging solutions",
+      "logo": "logo-yespac.jpg",
+      "type": "Full-time",
+      "period": "Jan 2024 — Sep 2025",
+      "location": "On-site",
+      "summary": "Led the R&D function and Quality Laboratory, combining technical leadership, process improvement and plant-wide digital transformation. Directed team performance, departmental KPIs and annual budget planning and led digital systems for Maintenance, Production, R&D Trials, Artwork Approval & Archiving, and CAPEX Project & Asset Management on Airtable, Power Platform, SharePoint and AI-assisted automation.",
+      "sections": [
+        {
+          "title": "Key contributions",
+          "bullets": [
+            "R&D, Quality & Team Leadership: Led the R&D and Quality Laboratory teams, set departmental KPIs, monitored performance and delivered monthly management reports. Prepared the annual R&D budget and controlled cost against approved targets.",
+            "Digital Transformation & Automation: Replaced paper and verbal requests with structured Airtable, SharePoint, Power Apps and Power Automate workflows used by Production, Maintenance, Quality, Procurement, Marketing and R&D.",
+            "AI Agent & SAP: Built an AI agent that creates SAP MM material masters for approved spare parts, consumables and masterbatch, with an approval queue.",
+            "R&D Strategy: Developed the R&D strategic vision, aligned with the EU PPWR.",
+            "Materials & Suppliers: Led trials and cross-supplier benchmarking of PP resins, additives and IML films for material selection and cost-effective sourcing.",
+            "Knowledge Management: Set up a central technical library for R&D and Quality."
+          ]
+        },
+        {
+          "title": "Key projects",
+          "bullets": [
+            "Maintenance Management System: 3 production halls, ~70 machines, ~1,000 requests a month.",
+            "Artwork Approval & Management: label review, approval and archiving with 8 print suppliers.",
+            "Trial Management System: used by 7 cross-functional teams.",
+            "AI-Powered SAP Material Creation: standardized creation with an approval queue.",
+            "CAPEX Project & Asset Management: end-to-end workflow for molds, machines and robots, from Sales capacity request and technical evaluation through procurement, supplier milestones, F0T/FAT and Quality acceptance, to receiving, handover and asset activation in SAP."
+          ]
+        }
       ],
-      tags: ["Injection molding", "IML", "SAP MM", "SAP QM", "Trials", "Airtable"] },
-    { role: "Quality and Food Safety Specialist",
-      org: "Mondelēz International",
-      logo: "logo-mondelez.jpg",
-      period: "Apr 2022 — Dec 2022",
-      location: "",
-      summary: "Full-time role in quality assurance and food safety at a Mondelēz food manufacturing site.",
-      bullets: [
-        "Worked in quality assurance and food safety on site, including standard operating procedures (SOPs)."
+      "tags": [
+        "Budget Management",
+        "Injection Molding",
+        "IML",
+        "Airtable",
+        "Power Platform",
+        "SAP MM"
+      ]
+    },
+    {
+      "role": "Senior R&D Engineer",
+      "org": "YES PAC Packaging solutions",
+      "logo": "logo-yespac.jpg",
+      "type": "Full-time",
+      "period": "Jan 2023 — Dec 2023",
+      "location": "6th of October, Cairo, Egypt",
+      "summary": "Worked on packaging development for thin-wall injection-molded and IML food packaging.",
+      "sections": [
+        {
+          "title": "Key contributions",
+          "bullets": [
+            "Innovation: Presented YES PAC to the InnoAward 2023 jury, contributing to sectoral and special awards and a place in the Industrial Innovation Award semi-finals.",
+            "Training: Completed InnoMag innovation management training on the ISO 56000 framework, and the WPO Packaging Technology Training."
+          ]
+        }
       ],
-      tags: ["Quality Assurance", "Food Safety", "GMP", "SOPs"] }
+      "tags": [
+        "SAP MM",
+        "Data Analytics",
+        "Injection Molding",
+        "IML"
+      ]
+    },
+    {
+      "role": "Quality and Food Safety Specialist",
+      "org": "Mondelēz International",
+      "logo": "logo-mondelez.jpg",
+      "type": "Full-time",
+      "period": "Apr 2022 — Dec 2022",
+      "location": "BTOR · On-site",
+      "summary": "Worked in quality assurance and food safety at a Mondelēz food manufacturing site, including standard operating procedures (SOPs).",
+      "sections": [],
+      "tags": [
+        "Quality Assurance",
+        "Good Manufacturing Practice (GMP)"
+      ]
+    }
+  ],
+  earlyExperience: [
+    {
+      "role": "Medical Representative",
+      "org": "Raxtra Pharma",
+      "logo": "",
+      "type": "Internship",
+      "period": "Jun 2021 — Jul 2021",
+      "location": "Alexandria, Egypt",
+      "bullets": []
+    },
+    {
+      "role": "Disability Assistance Peer (DAP) at the Center of Student Well-being AUC",
+      "org": "The American University in Cairo",
+      "logo": "logo-auc.jpg",
+      "type": "Part-time",
+      "period": "Feb 2018 — May 2021",
+      "location": "",
+      "bullets": [
+        "Worked closely with the Office of Student Disability Services to better empower differently-abled students at AUC."
+      ]
+    },
+    {
+      "role": "Social media Specialist for the Life Mentorship Program (LMP) at the Office of Student Life (OSL)",
+      "org": "The American University in Cairo",
+      "logo": "logo-auc.jpg",
+      "type": "Part-time",
+      "period": "Sep 2020 — Dec 2020",
+      "location": "",
+      "bullets": [
+        "Creating and implementing marketing plans, marketing strategies, and business plans.",
+        "Doing market research about audience insights.",
+        "Researching, analyzing, and comparing potential clients and suppliers.",
+        "Exploring and finalizing franchise opportunities.",
+        "Coordinating with different departments within the office.",
+        "Briefing and following up with designers, marketing agencies, and the production team.",
+        "Managing the social media platform of the company."
+      ]
+    },
+    {
+      "role": "Note Taker at Center of Student Well-being",
+      "org": "The American University in Cairo",
+      "logo": "logo-auc.jpg",
+      "type": "Part-time",
+      "period": "Feb 2020 — May 2020",
+      "location": "",
+      "bullets": [
+        "Provided notes on behalf of a student who received academic accommodations for the Intro to Computer Science class (CS 106).",
+        "Exam reader, exam proctor and exam scriber."
+      ]
+    },
+    {
+      "role": "Project Program Coordinator",
+      "org": "LessonUp",
+      "logo": "logo-lessonup.jpg",
+      "type": "Internship",
+      "period": "Jul 2020 — Dec 2020",
+      "location": "",
+      "bullets": [
+        "Filling, screening, organizing, and editing the database to track interviews.",
+        "Fully responsible for the recruitment process within the organization.",
+        "Developed and maintained the initiative structure and departments' scope and responsibilities.",
+        "Responsible for establishing job analysis and job descriptions.",
+        "Directed the learning and training process of the interns in the initiative, including analyzing and identifying needs and developing appropriate training plans.",
+        "Created HR policies and procedures for the company and ensured the implementation and adherence to HR policies and systems.",
+        "Created a rewarding and punishment system.",
+        "Followed up to ensure every employee was on track and nothing was missing.",
+        "Prepared fun sessions to motivate the interns.",
+        "Wrote professional acceptance and rejection emails and designed an instructor appreciation email."
+      ]
+    },
+    {
+      "role": "Operations and Logistics Head",
+      "org": "Career Reactor Congress - CRC",
+      "logo": "logo-crc.jpg",
+      "type": "",
+      "period": "Sep 2019 — Mar 2020",
+      "location": "",
+      "bullets": [
+        "Led a team of 10 people and mentored their roles.",
+        "Distributed tasks over the team members according to members' abilities and potentials.",
+        "Planned and managed all the logistical arrangements of the conference.",
+        "Negotiated a deal with a decoration company for a reasonable and competitive price.",
+        "Assigned and allocated the roles of 80 members for the conference day.",
+        "Distributed the ushers over the halls and the conference departments to assure the flow.",
+        "Assigned certain ushers for the speakers and VIPs."
+      ]
+    },
+    {
+      "role": "HR Specialist",
+      "org": "AUC First Year Program",
+      "logo": "logo-auc.jpg",
+      "type": "",
+      "period": "Jul 2019 — Dec 2019",
+      "location": "",
+      "bullets": [
+        "Managed the crew database (100 people).",
+        "Co-selected internal peer leaders for FYP orientation.",
+        "Tracked the performance of the Branding committee specialists (30 people).",
+        "Co-organized the peer leaders training session."
+      ]
+    },
+    {
+      "role": "Fundraising and Marketing Intern",
+      "org": "Egyptian Clothing Bank",
+      "logo": "logo-clothingbank.jpg",
+      "type": "Internship",
+      "period": "Aug 2019 — Sep 2019",
+      "location": "",
+      "bullets": [
+        "Represented the company in public affairs and collected donations.",
+        "Contacted Corporate Social Responsibility teams, individual donors, and local businesses and startups to increase the company's exposure and maximize monetary and clothing donations for campaigns."
+      ]
+    },
+    {
+      "role": "Market Research Intern",
+      "org": "Heya Hayah Foundation for Women Development",
+      "logo": "logo-heyahayah.jpg",
+      "type": "Internship",
+      "period": "Jul 2019 — Sep 2019",
+      "location": "",
+      "bullets": [
+        "Monitored and forecast current market trends.",
+        "Measured the effectiveness of marketing programs and strategies.",
+        "Collected data through surveys, questionnaires, and opinion polls.",
+        "Gathered data on target audience, competitors, and market needs."
+      ]
+    },
+    {
+      "role": "Camp Leader",
+      "org": "Blooms Egypt",
+      "logo": "logo-blooms.jpg",
+      "type": "Internship",
+      "period": "Jun 2019 — Jul 2019",
+      "location": "",
+      "bullets": [
+        "Responsible for a group of 10 students ages 8–10, including ensuring their well-being at all times.",
+        "Solved any problems they faced, documented their trip, and updated their parents.",
+        "Created feedback surveys for campers and parents alike.",
+        "Provided a database of their responses to the camp manager."
+      ]
+    },
+    {
+      "role": "Operations and Logistics Head",
+      "org": "Lef w Dawar",
+      "logo": "",
+      "type": "",
+      "period": "Jul 2018 — Mar 2019",
+      "location": "",
+      "bullets": [
+        "Outlined the project planning sheet.",
+        "Mentored the members' roles and reallocated duties.",
+        "Wrote proposals and formal emails.",
+        "Organized hall reservations for the project's event.",
+        "Supervised the social media team.",
+        "Launched an online awareness campaign.",
+        "Covered logistical arrangements of the project."
+      ]
+    }
   ],
 
   // Digital Gate gallery. Screenshots live in the screenshots/ folder.
@@ -814,19 +1064,31 @@ function render() {
       ${tags(g.items)}
     </div>`).join("");
 
+  const expMeta = x => [x.type, x.location].filter(Boolean).join(" · ");
+  const expBody = x => `${x.summary ? `<p class="tl-sum">${esc(x.summary)}</p>` : ""}
+        ${(x.sections || []).map(sec => `<p class="tl-sec">${esc(sec.title)}</p><ul class="ticks">${sec.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>`).join("")}
+        ${x.bullets && x.bullets.length ? `<ul class="ticks">${x.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}`;
+  const expHead = x => `<div class="tl-head">
+          <div class="tl-id">${x.logo ? `<img class="tl-logo" src="${esc(x.logo)}" alt="${esc(x.org)} logo" loading="lazy">` : `<span class="tl-logo tl-logo-blank" aria-hidden="true">${esc(x.org.trim().charAt(0))}</span>`}<div><h3>${esc(x.role)}</h3><p class="tl-org"><bdi>${esc(x.org)}</bdi></p>${expMeta(x) ? `<p class="tl-type">${esc(expMeta(x))}</p>` : ""}</div></div>
+          <div class="tl-meta">${x.period ? `<span class="pill">${esc(x.period)}</span>` : ""}</div>
+        </div>`;
+  const early = P.earlyExperience || [];
   $("#timeline").innerHTML = P.experience.map(x => `
     <article class="tl-item reveal">
       <span class="tl-dot" aria-hidden="true"></span>
       <div class="card tl-card">
-        <div class="tl-head">
-          <div class="tl-id">${x.logo ? `<img class="tl-logo" src="${esc(x.logo)}" alt="${esc(x.org)} logo" loading="lazy">` : ""}<div><h3>${esc(x.role)}</h3><p class="tl-org">${esc(x.org)}</p></div></div>
-          <div class="tl-meta">${x.period ? `<span class="pill">${esc(x.period)}</span>` : ""}${x.location ? `<span class="tl-loc">${icon("pin")}${esc(x.location)}</span>` : ""}</div>
-        </div>
-        ${x.summary ? `<p class="tl-sum">${esc(x.summary)}</p>` : ""}
-        <ul class="ticks">${x.bullets.map(b => `<li>${esc(b)}</li>`).join("")}</ul>
+        ${expHead(x)}
+        ${expBody(x)}
         ${tags(x.tags)}
       </div>
-    </article>`).join("");
+    </article>`).join("") + (early.length ? `
+    <article class="tl-item reveal">
+      <span class="tl-dot" aria-hidden="true"></span>
+      <details class="card tl-card tl-early">
+        <summary><span><b>Earlier experience</b><small>${early.length} internships and student roles, 2018 — 2021</small></span><span class="tl-early-ic" aria-hidden="true">+</span></summary>
+        <div class="tl-early-list">${early.map(x => `<div class="tl-early-item">${expHead(x)}${expBody(x)}</div>`).join("")}</div>
+      </details>
+    </article>` : "");
 
   $("#filters").innerHTML = P.projectFilters.map((f, i) =>
     `<button class="filter" type="button" data-filter="${esc(f.id)}" aria-pressed="${i === 0}">${esc(f.label)}</button>`).join("");
